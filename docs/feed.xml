@@ -3,7 +3,7 @@
 <title>Creative Opportunities</title>
 <link>https://example.com</link>
 <description>Jobs, grants, RFPs, residencies and calls for artists</description>
-<lastBuildDate>Wed, 02 Dec 2026 03:52:26 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 08:35:42 +0000</lastBuildDate>
 <item>
 <title>Endowments for Advancing the Humanities</title>
 <link>https://www.grants.gov/search-results-detail/364195</link>
@@ -58,6 +58,13 @@
 <link>https://www.grants.gov/search-results-detail/364310</link>
 <guid isPermaLink="false">6cac17c7b423afae22fbb7a8c6732542cc7515c2</guid>
 <description>National Endowment for the Humanities | opportunity 20270505-ECD</description>
+<category>grant</category>
+</item>
+<item>
+<title>testing the grant submission process from start to finish</title>
+<link>https://www.grants.gov/search-results-detail/364331</link>
+<guid isPermaLink="false">35ec2943717a22d20ca904bb0f8eeb5f2d9ffa49</guid>
+<description>Deadline 2027-02-28. National Endowment for the Arts | opportunity 2028ENDTOENDTEST</description>
 <category>grant</category>
 </item>
 <item>
@@ -122,13 +129,6 @@
 <guid isPermaLink="false">a27fcf1dd218a1e5625fb386bccfecd14918a2b8</guid>
 <description>Deadline 2026-12-14. National Endowment for the Arts | opportunity NEAPS2604</description>
 <category>grant</category>
-</item>
-<item>
-<title>Alaska AIR - Bunnell Street Arts Center Artist in Residence</title>
-<link>https://artistcommunities.org/directory/residencies/alaska-air-bunnell-street-arts-center-artist-residence</link>
-<guid isPermaLink="false">fc142072a9eae2680ae9730719c4650ac1a68a58</guid>
-<description>Bunnell Street Arts Center's "Alaska AIR" Artist-in-Residency program seeks international, US and Alaska artists looking to create new work and deeply engage Bunnell’s community.</description>
-<category>residency</category>
 </item>
 <item>
 <title>Alaska - Chulitna Lodge Wilderness Retreat Creative Residency</title>
@@ -219,6 +219,13 @@
 <link>https://artistcommunities.org/directory/residencies/ap-residency</link>
 <guid isPermaLink="false">a8f8ec9215fa469dd4228fa626a3a542092480ce</guid>
 <description>For 20 years, Proyecto´ace has welcomed thousands of artists from around the world.</description>
+<category>residency</category>
+</item>
+<item>
+<title>A Studio in the Woods</title>
+<link>https://artistcommunities.org/directory/residencies/studio-woods</link>
+<guid isPermaLink="false">4f3d73493852d008ced1e8e0896672ae505ac323</guid>
+<description>Movement is essential to life, but sometimes a person, community, or species is compelled to leave their home. This raises complex questions: what do you take with you and what gets left behind?</description>
 <category>residency</category>
 </item>
 <item>

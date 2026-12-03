@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-02T03:52:26.468113+00:00",
-  "count": 260,
+  "updated": "2026-12-03T08:35:42.487636+00:00",
+  "count": 261,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.360222+00:00",
+      "published": "2026-12-03T08:35:04.777570+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,7 +27,7 @@
       "link": "https://www.grants.gov/search-results-detail/364098",
       "summary": "National Endowment for the Humanities | opportunity 20261209-GE-GI-BP-BR-GGX",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.359867+00:00",
+      "published": "2026-12-03T08:35:04.777253+00:00",
       "deadline": "2026-12-16",
       "tags": [
         "grant"
@@ -44,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.359495+00:00",
+      "published": "2026-12-03T08:35:04.776945+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -61,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/363880",
       "summary": "National Endowment for the Humanities | opportunity 20261209-EDK-EDU",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.359071+00:00",
+      "published": "2026-12-03T08:35:04.776584+00:00",
       "deadline": "2026-12-09",
       "tags": [
         "grant"
@@ -78,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/361480",
       "summary": "National Endowment for the Humanities | opportunity 20260511-PCS",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.358710+00:00",
+      "published": "2026-12-03T08:35:04.776283+00:00",
       "deadline": "2026-12-15",
       "tags": [
         "grant"
@@ -95,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.358054+00:00",
+      "published": "2026-12-03T08:35:04.775730+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -112,7 +112,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:51.357581+00:00",
+      "published": "2026-12-03T08:35:04.775323+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -129,7 +129,7 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:50.629587+00:00",
+      "published": "2026-12-03T08:35:03.962614+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -141,12 +141,29 @@
       "location_mode": "not_specified"
     },
     {
+      "id": "35ec2943717a22d20ca904bb0f8eeb5f2d9ffa49",
+      "title": "testing the grant submission process from start to finish",
+      "link": "https://www.grants.gov/search-results-detail/364331",
+      "summary": "National Endowment for the Arts | opportunity 2028ENDTOENDTEST",
+      "source": "Grants.gov",
+      "published": "2026-12-03T08:35:03.221551+00:00",
+      "deadline": "2027-02-28",
+      "tags": [
+        "grant"
+      ],
+      "region": null,
+      "opportunity_type": "grant_or_funding",
+      "kind": "opportunity",
+      "description": "National Endowment for the Arts | opportunity 2028ENDTOENDTEST",
+      "location_mode": "not_specified"
+    },
+    {
       "id": "b464cab17cd3855d2bfe8afa9551abfd9695bb96",
       "title": "Ambassadors Fund for Cultural Preservation Large Grants Program",
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.901890+00:00",
+      "published": "2026-12-03T08:35:03.221124+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -163,7 +180,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.901230+00:00",
+      "published": "2026-12-03T08:35:03.220541+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -180,7 +197,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.232559+00:00",
+      "published": "2026-12-03T08:35:02.481983+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -197,7 +214,7 @@
       "link": "https://www.grants.gov/search-results-detail/362982",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM01",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.232092+00:00",
+      "published": "2026-12-03T08:35:02.481602+00:00",
       "deadline": "2026-12-07",
       "tags": [
         "grant"
@@ -214,7 +231,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.231638+00:00",
+      "published": "2026-12-03T08:35:02.481219+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -231,7 +248,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.230357+00:00",
+      "published": "2026-12-03T08:35:02.480157+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -248,7 +265,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.229819+00:00",
+      "published": "2026-12-03T08:35:02.479694+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -265,7 +282,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.229336+00:00",
+      "published": "2026-12-03T08:35:02.479328+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -282,7 +299,7 @@
       "link": "https://www.grants.gov/search-results-detail/364253",
       "summary": "National Endowment for the Arts | opportunity NEAPS2604",
       "source": "Grants.gov",
-      "published": "2026-12-02T03:51:49.228940+00:00",
+      "published": "2026-12-03T08:35:02.479042+00:00",
       "deadline": "2026-12-14",
       "tags": [
         "grant"
@@ -297,32 +314,12 @@
       ]
     },
     {
-      "id": "fc142072a9eae2680ae9730719c4650ac1a68a58",
-      "title": "Alaska AIR - Bunnell Street Arts Center Artist in Residence",
-      "link": "https://artistcommunities.org/directory/residencies/alaska-air-bunnell-street-arts-center-artist-residence",
-      "summary": "Bunnell Street Arts Center's \"Alaska AIR\" Artist-in-Residency program seeks international, US and Alaska artists looking to create new work and deeply engage Bunnell’s community.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.998802+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": "West",
-      "kind": "opportunity",
-      "description": "Bunnell Street Arts Center's \"Alaska AIR\" Artist-in-Residency program seeks international, US and Alaska artists looking to create new work and deeply engage Bunnell’s community.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
       "id": "493a3f87d324cd970f1e46e106ad1f46d3a6f610",
       "title": "Alaska - Chulitna Lodge Wilderness Retreat Creative Residency",
       "link": "https://artistcommunities.org/directory/residencies/alaska-chulitna-lodge-wilderness-retreat-creative-residency",
       "summary": "Chulitna Lodge Wilderness Retreat seeks to provide the time, space, clarity and facilities for all forms of creative professionals or enthusiastic hobbyists to make and meditate.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.998557+00:00",
+      "published": "2026-12-03T08:35:01.338816+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -339,7 +336,7 @@
       "link": "https://artistcommunities.org/directory/residencies/al-mickey-quinlan-artist-residency",
       "summary": "Whitefish Bay, located on Wisconsin's Door Peninsula , has long been a creative haven for artists who were an important part of the local community and brought the process of creating art into daily life.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.998428+00:00",
+      "published": "2026-12-03T08:35:01.338696+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -359,7 +356,7 @@
       "link": "https://artistcommunities.org/directory/residencies/airnewport",
       "summary": "The Newport artist residency, AiR/Newport is designed to encourage the creative, intellectual and personal growth of emerging to established visual artists and designers by giving them the time, space and solitude needed to create, apart from the daily demands of production and deadlines.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.997679+00:00",
+      "published": "2026-12-03T08:35:01.337995+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -380,7 +377,7 @@
       "link": "https://artistcommunities.org/directory/residencies/adriftproject-residency-inc",
       "summary": "adriftproject hosts artist residencies aboard SV Hawa for up to two residents at a time as we transit the lovely and diverse US east coast following good weather.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.997110+00:00",
+      "published": "2026-12-03T08:35:01.337464+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -400,7 +397,7 @@
       "link": "https://artistcommunities.org/directory/residencies/activate-residency",
       "summary": "Boston Center for the Arts’ ACTivate Residency will award seven-day residencies to individuals and small groups of artists to create site-responsive work in the historic Cyclorama. The work can be performative and/or visual in nature and is meant to activate artists and our spaces.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.996727+00:00",
+      "published": "2026-12-03T08:35:01.337101+00:00",
       "deadline": null,
       "tags": [
         "grant",
@@ -421,7 +418,7 @@
       "link": "https://artistcommunities.org/directory/residencies/acre-academic-and-creative-research-residency-programme",
       "summary": "The ACRE (Academic and Creative Research) Residency Programme invites artists, researchers, writers, and creative practitioners to live and work at Braziers Park while developing independent projects.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.996050+00:00",
+      "published": "2026-12-03T08:35:01.336463+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -444,7 +441,7 @@
       "link": "https://artistcommunities.org/directory/residencies/acre",
       "summary": "ACRE’s Residency Program takes place every summer in the Driftless region of Wisconsin.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.995966+00:00",
+      "published": "2026-12-03T08:35:01.336391+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -480,7 +477,7 @@
       "link": "https://artistcommunities.org/directory/residencies/ace-ashevillechicago-exchange-choreographic-fellowship",
       "summary": "An ACE Fellowship in Dance provides immersive creative time and space to selected artists, free of charge.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.995726+00:00",
+      "published": "2026-12-03T08:35:01.336177+00:00",
       "deadline": null,
       "tags": [
         "grant",
@@ -506,7 +503,7 @@
       "link": "https://artistcommunities.org/directory/residencies/aca-soundscape-field-station-canaveral-national-seashore",
       "summary": "ACA Soundscape Field Station at Canaveral National Seashore is a partnership between Atlantic Center for the Arts and Canaveral National Seashore.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.995129+00:00",
+      "published": "2026-12-03T08:35:01.335652+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -530,7 +527,7 @@
       "link": "https://artistcommunities.org/directory/residencies/aca-sample-residency-0",
       "summary": "Description here.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.994831+00:00",
+      "published": "2026-12-03T08:35:01.335404+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -553,7 +550,7 @@
       "link": "https://artistcommunities.org/directory/residencies/abbey-scholarship-painting",
       "summary": "Abbey Awards offers residencies for painters at the British School at Rome, selected from an annual submission, open to UK and US citizens and residents. Artists of all nationalities who have lived in the UK or US for 5 years are eligible to apply.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.994099+00:00",
+      "published": "2026-12-03T08:35:01.334723+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -573,7 +570,7 @@
       "link": "https://artistcommunities.org/directory/residencies/abbey-foundation-studio-grant",
       "summary": "Beginning in 2025, The Abbey Foundation will begin to offer 6 month residencies for day use of the 850 square foot studio space. There is also a screened in area attached to the indoor studio which is available for large scale works.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.993386+00:00",
+      "published": "2026-12-03T08:35:01.334058+00:00",
       "deadline": null,
       "tags": [
         "grant",
@@ -591,7 +588,7 @@
       "link": "https://artistcommunities.org/directory/residencies/ap-residency",
       "summary": "For 20 years, Proyecto´ace has welcomed thousands of artists from around the world.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.992975+00:00",
+      "published": "2026-12-03T08:35:01.333688+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -611,12 +608,32 @@
       ]
     },
     {
+      "id": "4f3d73493852d008ced1e8e0896672ae505ac323",
+      "title": "A Studio in the Woods",
+      "link": "https://artistcommunities.org/directory/residencies/studio-woods",
+      "summary": "Movement is essential to life, but sometimes a person, community, or species is compelled to leave their home. This raises complex questions: what do you take with you and what gets left behind?",
+      "source": "Artist Communities Alliance",
+      "published": "2026-12-03T08:35:01.333627+00:00",
+      "deadline": null,
+      "tags": [
+        "residency"
+      ],
+      "region": "West",
+      "kind": "opportunity",
+      "description": "Movement is essential to life, but sometimes a person, community, or species is compelled to leave their home. This raises complex questions: what do you take with you and what gets left behind?",
+      "opportunity_type": "residency",
+      "location_mode": "not_specified",
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
       "id": "9e9fd9e057b83bf34397d143f0e435c0f038b25a",
       "title": "6okken Residency",
       "link": "https://artistcommunities.org/directory/residencies/6okken-residency",
       "summary": "6okken is an artist-run residency in Oishi, a small village on the north shore of Lake Kawaguchi at the foot of Mt. Fuji, about two hours from Tokyo by bus. Six houses stand together, and the artists who run 6okken live and work in the same cluster.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.992240+00:00",
+      "published": "2026-12-03T08:35:01.332937+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -636,7 +653,7 @@
       "link": "https://artistcommunities.org/directory/residencies/2027-eutopia-art-residencies-greece",
       "summary": "Eutopia — from the Greek εὖ (good) and τόπος (place). Not a utopia. A real place, with real conditions, designed for the kind of creative work that requires time, atmosphere, and human connection.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.991605+00:00",
+      "published": "2026-12-03T08:35:01.332356+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -653,7 +670,7 @@
       "link": "https://artistcommunities.org/directory/residencies/2027-edgar-heap-birds-family-artist-residency",
       "summary": "The Tyler School of Art and Architecture invites applications for a spring 2027 residency in the Art Department, which encompasses undergraduate and graduate programs in Ceramics, Fibers and Material Studies, Glass, Metals/Jewelry/CAD-CAM, Painting, Photography, Printmaking, and Sculpture.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.990760+00:00",
+      "published": "2026-12-03T08:35:01.331566+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -682,7 +699,7 @@
       "link": "https://artistcommunities.org/directory/residencies/2026-springsummer-ceramics-artist-residency-program",
       "summary": "The Eureka Springs School of the arts is looking for practicing ceramics artists who are seeking focused time to refine their skills, create work and/or explore new avenues within their medium.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.990088+00:00",
+      "published": "2026-12-03T08:35:01.330959+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -705,7 +722,7 @@
       "link": "https://artistcommunities.org/directory/residencies/2026-mentored-woodworking-residency-doug-stowe",
       "summary": "The Eureka Springs School of the Arts is looking for practicing woodworkers and craftspeople seeking focused time to refine their abilities, create new work, and expand their knowledge in a Mentored Residency under Master Woodcrafter, Doug Stowe.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.989314+00:00",
+      "published": "2026-12-03T08:35:01.330242+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -725,7 +742,7 @@
       "link": "https://artistcommunities.org/directory/residencies/2025-oolite-arts-liveinart-residency-program",
       "summary": "The Oolite Arts’ Live.In.Art Residency Program provides artists with the time, space, and resources to reach new levels of excellence.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.988651+00:00",
+      "published": "2026-12-03T08:35:01.329641+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -749,7 +766,7 @@
       "link": "https://artistcommunities.org/directory/residencies/2025-artist-writer-residencies-gibraltar-point-toronto-island",
       "summary": "Are you an artist or writer seeking a space to focus on your next project? Look no further! We're thrilled to share that we have just opened applications for self-directed residencies for 2025.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.987920+00:00",
+      "published": "2026-12-03T08:35:01.328969+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -769,7 +786,7 @@
       "link": "https://artistcommunities.org/directory/residencies/100-west-corsicana-artist-writer-residency",
       "summary": "CORSICANA ARTIST & WRITER RESIDENCY supports the creation and presentation of art and literature with generous provisions and historic space. Founded in 2012 at 100 West, and organized in 2017 as a 501(c)(3) nonprofit.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.987183+00:00",
+      "published": "2026-12-03T08:35:01.328293+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -789,7 +806,7 @@
       "link": "https://artistcommunities.org/directory/residencies/kathmandu-international-artist-residency-kiar-2027",
       "summary": "Nestled between India and China, Nepal is a land of breathtaking landscapes, rich traditions, and diverse cultures. Home to the majestic Himalayas—including Mount Everest—Nepal offers everything from subtropical valleys with banana trees to alpine forests with grazing yaks.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.986299+00:00",
+      "published": "2026-12-03T08:35:01.327492+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -809,7 +826,7 @@
       "link": "https://artistcommunities.org/directory/residencies/kala-yatra-artist-residency-nepal-2026-27",
       "summary": "Kala Yatra invites applications for its concept-driven, community-engaged artist residency program in Kathmandu, Nepal.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.985760+00:00",
+      "published": "2026-12-03T08:35:01.327015+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -840,7 +857,7 @@
       "link": "https://artistcommunities.org/directory/residencies/artsindustry-residency",
       "summary": "For more than fifty years, Arts/Industry has been connecting artists with the resources, technology, and materials of Kohler Co., and providing a place to explore new ideas, processes, and perspectives. Artists from all disciplines are encouraged to apply.",
       "source": "Artist Communities Alliance",
-      "published": "2026-12-02T03:51:47.984937+00:00",
+      "published": "2026-12-03T08:35:01.326246+00:00",
       "deadline": null,
       "tags": [
         "residency"
@@ -1103,7 +1120,7 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . Discovering John Baer, an Untrained Master Photographer The Young Women Who Prefigured the Hudson River School The “Amphibian Modernist” Who Refused to Imitate This Black Friday, Shop From Artists and Art Nonprofits Nick Cave and India Pavilion Win Widely Boycotted Venice Biennale Awards Sponsored Opportunities in December 2026 Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers. Sponsored The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC.",
+      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . Why Boycott Art Basel Miami Beach and Why Now Did Vermeer Really Paint \"The Love Letter\"? When Artists Were Essential Workers Discovering John Baer, an Untrained Master Photographer The Young Women Who Prefigured the Hudson River School Sponsored Opportunities in December 2026 Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers. Sponsored The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC.",
       "opportunity_type": "grant_or_funding",
       "location_mode": "not_specified",
       "required_roles": [
@@ -1174,7 +1191,7 @@
       ],
       "region": null,
       "kind": "opportunity",
-      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . Discovering John Baer, an Untrained Master Photographer The Young Women Who Prefigured the Hudson River School The “Amphibian Modernist” Who Refused to Imitate This Black Friday, Shop From Artists and Art Nonprofits Nick Cave and India Pavilion Win Widely Boycotted Venice Biennale Awards Sponsored Opportunities in December 2026 Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers. Sponsored The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC.",
+      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . Why Boycott Art Basel Miami Beach and Why Now Did Vermeer Really Paint \"The Love Letter\"? When Artists Were Essential Workers Discovering John Baer, an Untrained Master Photographer The Young Women Who Prefigured the Hudson River School Sponsored Opportunities in December 2026 Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers. Sponsored The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC.",
       "opportunity_type": "fellowship",
       "location_mode": "not_specified",
       "required_roles": [
@@ -1247,7 +1264,7 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . Discovering John Baer, an Untrained Master Photographer The Young Women Who Prefigured the Hudson River School The “Amphibian Modernist” Who Refused to Imitate This Black Friday, Shop From Artists and Art Nonprofits Nick Cave and India Pavilion Win Widely Boycotted Venice Biennale Awards Sponsored Opportunities in December 2026 Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers. Sponsored The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC.",
+      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . Why Boycott Art Basel Miami Beach and Why Now Did Vermeer Really Paint \"The Love Letter\"? When Artists Were Essential Workers Discovering John Baer, an Untrained Master Photographer The Young Women Who Prefigured the Hudson River School Sponsored Opportunities in December 2026 Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers. Sponsored The Bennett Prize Names 10 Finalists for the $75,000 Award for Women Figurative Realist Painters The fifth round marks a decade of the prize with a five-member jury and entrants from 47 states and DC.",
       "opportunity_type": "fellowship",
       "location_mode": "onsite",
       "required_roles": [
@@ -3959,6 +3976,36 @@
       "image": null
     },
     {
+      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
+      "title": "Taking Note",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "6bcb40c12013bf913016d4fc515f31b112ef0729",
+      "title": "Illumination Project - Robert W. Healy Public Safety Facility",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Wodiczko · LED light display · East Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "14d2304ece63c74bdfae66b29c9e5af09dd24a17",
       "title": "Drawn Water",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -4064,21 +4111,6 @@
       "image": null
     },
     {
-      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
-      "title": "Taking Note",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "cd86b579e0755a58fa83fb1f064356f42b047713",
       "title": "Quake",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -4113,21 +4145,6 @@
       "title": "Alley Cats",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
       "summary": "by McKie · Bench · Wellington-Harrington, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3d47729fc0658754fb11ab682b688298f6e58c5a",
-      "title": "Children's Collaborative Mural",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Gregory; Wye · Wall-mounted mosaic · The Port, Cambridge",
       "source": "Cambridge Public Art",
       "published": "2000-01-01T00:00:00+00:00",
       "deadline": null,
