@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-10T23:42:56.982065+00:00",
-  "count": 262,
+  "updated": "2026-12-12T00:05:27.377648+00:00",
+  "count": 201,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.650646+00:00",
+      "published": "2026-12-12T00:04:21.344157+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,7 +27,7 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.650198+00:00",
+      "published": "2026-12-12T00:04:21.343640+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -44,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/364098",
       "summary": "National Endowment for the Humanities | opportunity 20261209-GE-GI-BP-BR-GGX",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.649751+00:00",
+      "published": "2026-12-12T00:04:21.343158+00:00",
       "deadline": "2026-12-16",
       "tags": [
         "grant"
@@ -61,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/361480",
       "summary": "National Endowment for the Humanities | opportunity 20260511-PCS",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.649327+00:00",
+      "published": "2026-12-12T00:04:21.342676+00:00",
       "deadline": "2026-12-15",
       "tags": [
         "grant"
@@ -78,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.648537+00:00",
+      "published": "2026-12-12T00:04:21.341817+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -95,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.647989+00:00",
+      "published": "2026-12-12T00:04:21.341254+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -112,7 +112,7 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:10.040861+00:00",
+      "published": "2026-12-12T00:04:20.500683+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -129,7 +129,7 @@
       "link": "https://www.grants.gov/search-results-detail/364363",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01GAP1",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:09.387529+00:00",
+      "published": "2026-12-12T00:04:19.634487+00:00",
       "deadline": "2027-02-11",
       "tags": [
         "grant"
@@ -146,7 +146,7 @@
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:09.386978+00:00",
+      "published": "2026-12-12T00:04:19.633917+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -163,7 +163,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:09.386205+00:00",
+      "published": "2026-12-12T00:04:19.633018+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -180,7 +180,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.773738+00:00",
+      "published": "2026-12-12T00:04:18.865074+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -197,7 +197,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.773203+00:00",
+      "published": "2026-12-12T00:04:18.864478+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -214,7 +214,7 @@
       "link": "https://www.grants.gov/search-results-detail/364365",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHLABS",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.772408+00:00",
+      "published": "2026-12-12T00:04:18.863607+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -234,7 +234,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.771268+00:00",
+      "published": "2026-12-12T00:04:18.862337+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -251,7 +251,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.770600+00:00",
+      "published": "2026-12-12T00:04:18.861614+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -268,7 +268,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.770085+00:00",
+      "published": "2026-12-12T00:04:18.861045+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -285,7 +285,7 @@
       "link": "https://www.grants.gov/search-results-detail/364253",
       "summary": "National Endowment for the Arts | opportunity NEAPS2604",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.769663+00:00",
+      "published": "2026-12-12T00:04:18.860593+00:00",
       "deadline": "2026-12-14",
       "tags": [
         "grant"
@@ -305,7 +305,7 @@
       "link": "https://www.grants.gov/search-results-detail/364364",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHGRANTS",
       "source": "Grants.gov",
-      "published": "2026-12-10T23:42:08.769182+00:00",
+      "published": "2026-12-12T00:04:18.860077+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -320,558 +320,19 @@
       ]
     },
     {
-      "id": "493a3f87d324cd970f1e46e106ad1f46d3a6f610",
-      "title": "Alaska - Chulitna Lodge Wilderness Retreat Creative Residency",
-      "link": "https://artistcommunities.org/directory/residencies/alaska-chulitna-lodge-wilderness-retreat-creative-residency",
-      "summary": "Chulitna Lodge Wilderness Retreat seeks to provide the time, space, clarity and facilities for all forms of creative professionals or enthusiastic hobbyists to make and meditate.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.917630+00:00",
-      "deadline": null,
+      "id": "196c46e915a23e1c2e0691812844008d9a871217",
+      "title": "ArtParty Inc. $2,000 Merit Art Competition",
+      "link": "https://artdeadline.com/ops/artparty/",
+      "summary": "U.S. National Deadline: January 31, 2027 – The Georgia Merit Art Contest Series, hosted by ArtParty Inc., is a monthly skill-based art competition awarding a $2,000 USD prize per monthly contest. Artists are invited to enter an open theme (“Best or Favorite Work”) with no assigned prompts…",
+      "source": "ArtDeadline",
+      "published": "2026-12-11T03:28:03+00:00",
+      "deadline": "2027-01-31",
       "tags": [
-        "residency"
+        "opportunity"
       ],
-      "region": "West",
+      "region": "South",
       "kind": "opportunity",
-      "description": "Chulitna Lodge Wilderness Retreat seeks to provide the time, space, clarity and facilities for all forms of creative professionals or enthusiastic hobbyists to make and meditate.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified"
-    },
-    {
-      "id": "6ddac317087f3c2a4fb5624e70ef1a69c1c14d29",
-      "title": "Al & Mickey Quinlan Artist Residency",
-      "link": "https://artistcommunities.org/directory/residencies/al-mickey-quinlan-artist-residency",
-      "summary": "Whitefish Bay, located on Wisconsin's Door Peninsula , has long been a creative haven for artists who were an important part of the local community and brought the process of creating art into daily life.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.917479+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": "Midwest",
-      "kind": "opportunity",
-      "description": "Whitefish Bay, located on Wisconsin's Door Peninsula , has long been a creative haven for artists who were an important part of the local community and brought the process of creating art into daily life.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "8bf5a31d98c853ddda1126ceac947a5c4c3f6ef9",
-      "title": "AiR/Newport",
-      "link": "https://artistcommunities.org/directory/residencies/airnewport",
-      "summary": "The Newport artist residency, AiR/Newport is designed to encourage the creative, intellectual and personal growth of emerging to established visual artists and designers by giving them the time, space and solitude needed to create, apart from the daily demands of production and deadlines.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.916507+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "The Newport artist residency, AiR/Newport is designed to encourage the creative, intellectual and personal growth of emerging to established visual artists and designers by giving them the time, space and solitude needed to create, apart from the daily demands of production and deadlines.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist",
-        "Designer"
-      ]
-    },
-    {
-      "id": "351ce5c329e254d64ce2a0bc4465bc19543fbfe8",
-      "title": "adriftproject Residency Inc.",
-      "link": "https://artistcommunities.org/directory/residencies/adriftproject-residency-inc",
-      "summary": "adriftproject hosts artist residencies aboard SV Hawa for up to two residents at a time as we transit the lovely and diverse US east coast following good weather.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.915797+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "adriftproject hosts artist residencies aboard SV Hawa for up to two residents at a time as we transit the lovely and diverse US east coast following good weather.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "9d88fe2445bfaaaac64b0c498392f1199e1a931f",
-      "title": "ACTivate Residency",
-      "link": "https://artistcommunities.org/directory/residencies/activate-residency",
-      "summary": "Boston Center for the Arts’ ACTivate Residency will award seven-day residencies to individuals and small groups of artists to create site-responsive work in the historic Cyclorama. The work can be performative and/or visual in nature and is meant to activate artists and our spaces.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.915345+00:00",
-      "deadline": null,
-      "tags": [
-        "grant",
-        "residency"
-      ],
-      "region": "Northeast",
-      "kind": "opportunity",
-      "description": "Boston Center for the Arts’ ACTivate Residency will award seven-day residencies to individuals and small groups of artists to create site-responsive work in the historic Cyclorama. The work can be performative and/or visual in nature and is meant to activate artists and our spaces.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "86136157b1de5dd5ffb6ed53c289db0a39761076",
-      "title": "ACRE (Academic and Creative Research) Residency Programme",
-      "link": "https://artistcommunities.org/directory/residencies/acre-academic-and-creative-research-residency-programme",
-      "summary": "The ACRE (Academic and Creative Research) Residency Programme invites artists, researchers, writers, and creative practitioners to live and work at Braziers Park while developing independent projects.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.914456+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "The ACRE (Academic and Creative Research) Residency Programme invites artists, researchers, writers, and creative practitioners to live and work at Braziers Park while developing independent projects.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Research / Prototype"
-      ]
-    },
-    {
-      "id": "98d238a867178f4011061f56ef6ffa7697b7a317",
-      "title": "ACRE",
-      "link": "https://artistcommunities.org/directory/residencies/acre",
-      "summary": "ACRE’s Residency Program takes place every summer in the Driftless region of Wisconsin.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.914357+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": "Midwest",
-      "kind": "opportunity",
-      "description": "ACRE An attentive group faces a speaker in front of a foggy lush green backdrop at the bottom of a sloping hill. Two rows of people face each other in the grass on a sunny day, each person stretches their arms in a different direction reaching out to the sides or up to the sky. View from the head of a long shared table in a screened-in kitchen flooded with daylight where several people facing one another eat and talk. A black person with a head scarf seated at a clay throwing wheel, shaping a ring of wet clay with their hands. A person with short, dark hair speaks and holds a block of clay in front of a group formed in a semi-circle around a table with several cone-shaped pieces of clay, a spray bottle, and a rolling pin. A large group of people gathered at dusk sitting on tree stumps and log benches around a glowing fire pit. Four people stand over a frame of handmade paper drying on a screen on the ground. ACRE Organization ACRE Steuben, WI, United States ACRE’s Residency Program takes place every summer in the Driftless region of Wisconsin. Set on 1,000 acres of wetland, hills, and farmland, the residency hosts artists who live and work in a communal setting that includes expansive work spaces, kitchen serving three meals per day, performance stage, wood shop, art and tech facility, and sound, fiber, screenprinting, metalwork, and ceramics studios. Residents are encouraged to balance their time between producing work, contemplating their practice, and engaging with the community. The Visiting Artist program invites established artists to conduct studio visits and present lectures and other experimental programs. Studio staff also offer demos and in-depth workshops to residents. Each year ACRE welcomes approximately 60 emerging, often underrepresented, artists of all disciplines to attend one of three 14-day residency sessions. Residents are selected through a rigorous review process by respected panelists who work in the visual arts from Chicago and across the country. ACRE practices a participatory leadership structure that enriches our operations and programs, by inviting participants to become key decision-makers for the organization, facilitating community-centered evaluation, soliciting feedback, and practicing a shared dedication to making iterative improvements. Every artist who has participated in the residency is invited to return as staff, serve on a committee, and ultimately direct the future of the organization. Contact Program Website info@acreresidency.org 48193 County Rd E Steuben , WI 54657 United States Residency Program Information Year Founded 2010 Context Rural Residency Structure Stand-alone Residency Program Type Studio-based (with housing) Community-engaged Experiential Residency Program Summary Residency Length - 2 weeks Languages English Average Number of Artists in Residence at a Time 25 Collaborative Residency May apply as a team Discipline Drawing Interdisciplinary Arts Mixed Media Painting Printmaking Sculpture Visual Arts Book Arts Ceramics/Clay Arts/Pottery Digital Fabrication Installation Arts Paper Arts Textile & Fiber Arts/Weaving Woodworking Criticism New Genres Playwriting Poetry Writing Choreography Dance Performance Art Music Animation Augmented Reality Computing Digital Media Documentary Electronic Arts Film Moving Image Multimedia Arts Photography Sound Art TV + Radio Virtual Reality Graphic Design Illustration Environmental Arts Public Art Social Practice Storytelling Biology Ecology Environmentalism/Conservation Science Art Conservation Art Education Art History Philosophy Companions Pets are not allowed Country of Residence Open to artists based anywhere in the world Family Friendly N/A Stage of Career Any stage of career Emerging Additional Expectations/Opportunities Participate in open studio with fellow residents Teach in studio Lead workshop for fellow residents Lead a skill share How does your residency program support artists? Opportunity to be in another context Opportunity to travel Unstructured time Access to studio space to create new work Access to equipment, specialized facilities and/or technical support Access to training on new artistic techniques and/or apprenticeship Inspiration from natural environment Opportunities to collaborate with other artists/residents Opportunities to develop relationships with other artists/residents Opportunities to exhibit or perform new work Application Information Additional Eligibility Information Application FAQs Number of Artists Accepted in Most Current Year 60 Total Applicant Pool in Most Current Year 700 Artist Stipend 0 US Dollar (USD) Travel Stipend/Material Stipends Residency Fees 700 US Dollar (USD) Fee Details Subsidized $50/day residency fee, totaling $700 per 14-day session. Grant/Scholarship/Other Funding Support 350 US Dollar (USD) 700 US Dollar (USD) Grant/Scholarship/Other Funding Support Details To qualify for a Scholarship, applicants must meet the following requirements: All applicants must be at least 18 years of age. Apply to the ACRE Residency Program by program deadline. Indicate eligibility for Scholarship and complete the financial aid section on the ACRE application form. Scholarships are not guaranteed. Visit our Scholarships page for more information on special scholarship opportunities. Application Fee 40 US Dollar (USD) Application Type Open application Accessibility What does your program provide during the residency experience? Pre-orientation Manual / handbook before arrival Communication before arrival to discuss accommodations, medical conditions, or other health needs Orientation upon arrival Contact information and available accommodations for programs, events, and campus Full description of accessibility on campus Links to resources, effective practices, grievance procedures, etc. Materials in large print Written and or hard copies of text being presented Accessible seating Staff/volunteer reading information aloud Staff/volunteer giving directions Staff/volunteer providing guidance to help locate facilities or activities Contact info for accessibility requests for event/programming Is your campus wheelchair accessible? Partially Accessible Accessibility Statement/Info Page https://www.acreresidency.org/about/accessibility Additional Accessibility Information ACRE is committed to being open and accessible to all artists. We are eager to work with you directly to ensure we will be able to meet your needs. The residency is located on a 1000-acre farm in Wisconsin’s Driftless Region. Living, dining, and studio spaces are communal. The residency is comprised of several main buildings and several outbuildings located around the residency property. Residents regularly travel between buildings for meals, to use facilities, or participate in workshops, performances, or other activities during the session. While the main buildings are wheelchair accessible, the property's terrain and some of the farm structures and outbuildings may not be accessible to everyone. Specifically, a communal studio area and the looms for our fibers department are located on the second floor of a building with no elevator. Each facility is managed by a volunteer artist tech who is able, to the best of their ability, to help with studio activities and projects that may require physical assistance. There is a volunteer staff person “on-call” at all times to provide assistance to residents including shuttles around campus, assistance with basic navigation, and emergency assistance if necessary. All of our sleeping accommodations and the majority of our facilities are ground-floor accessible. The majority of the common areas including our dining hall/kitchen, main lodge, and library are wheelchair accessible. We are prepared to produce or facilitate accommodations such as large print materials, wheelchair ramps, travel assistance, adjusted or private sleeping accommodations, and any other actions that our volunteer staff are reasonably able to fulfill. ",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Fabricator",
-        "Digital Fabrication Specialist",
-        "Artist"
-      ],
-      "project_types": [
-        "Installation",
-        "Experiential Environment",
-        "Public Art",
-        "Sculpture",
-        "Exhibition"
-      ],
-      "materials": [
-        "Metal",
-        "Ceramic",
-        "Textile",
-        "Fabric",
-        "Wood"
-      ]
-    },
-    {
-      "id": "1305b2cb6a54d36291df448255464ca72b766ad1",
-      "title": "ACE (Asheville/Chicago Exchange) Choreographic Fellowship",
-      "link": "https://artistcommunities.org/directory/residencies/ace-ashevillechicago-exchange-choreographic-fellowship",
-      "summary": "An ACE Fellowship in Dance provides immersive creative time and space to selected artists, free of charge.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.914056+00:00",
-      "deadline": null,
-      "tags": [
-        "grant",
-        "residency"
-      ],
-      "region": "Midwest",
-      "kind": "opportunity",
-      "description": "ACE (Asheville/Chicago Exchange) Choreographic Fellowship Dancers in rehearsal ACE (Asheville/Chicago Exchange) Choreographic Fellowship Organization Trillium Arts Mars Hill, NC, United States An ACE Fellowship in Dance provides immersive creative time and space to selected artists, free of charge. Available to established Chicago area choreographers and dancemakers, awardees receive the rare opportunity of uninterrupted time and space to create their next great work, along a variety of supportive financial benefits. The length of the residency is one to two weeks, and the choreographer can be joined by 3-5 dancers/collaborators. There is no expectation of producing any specific work or material. However, during the ACE Fellowship, artists are invited to engage with the regional community in a variety of ways. During the residency, there may be a Meet the Artists event, or other opportunities for the Chicago-based artists to interact and exchange time and talent with members of the local arts community. Trillium Arts acts as a facilitator for this “Exchange” portion of ACE, providing suggestions for pairings and introductions as necessary. Beyond any selected engagements, this is a self-directed program, and the artists determine the specific ways to use their residency time. Contact Program Website 13128132743 heather@trilliumartsnc.org 357 Joe Brown Road Mars Hill , NC 28754 United States Residency Program Information Year Founded 2020 Context Rural Residency Structure Stand-alone Residency Program Type Studio-based (with housing) Thematic Retreat Community-engaged Research Experiential Residency Program Summary Residency Length - 14 days Languages English Average Number of Artists in Residence at a Time 5 Collaborative Residency N/A Discipline Interdisciplinary Arts Choreography Dance Performance Art Companions Pets (Non-service animals) Country of Residence Only open to artists based in country the program is located Family Friendly Spouses/partners allowed for full stay (non-collaborators) Children allowed for full stay Stage of Career Mid-career Established Additional Expectations/Opportunities Participate in public programming Give artist talk or presentation Teach in studio Lead workshop for the public Lead a skill share How does your residency program support artists? Opportunity to be in another context Immersion in new culture and/context Unstructured time Unrestricted funding Research support Art production support Access to studio space to create new work Access to equipment, specialized facilities and/or technical support Inspiration from natural environment Inspiration from cultural context Professional development support and/or trainings Opportunities to develop relationships with local or regional artists/arts organizations Opportunities to collaborate with local or regional artists/arts organizations Opportunities for work with the local community Opportunities to exhibit or perform new work Application Information Number of Artists Accepted in Most Current Year 3 Total Applicant Pool in Most Current Year 3 Artist Stipend 1000 US Dollar (USD) Travel Stipend/Material Stipends 500 US Dollar (USD) Residency Fees 0 US Dollar (USD) Grant/Scholarship/Other Funding Support Application Fee 0 US Dollar (USD) Application Type Application by invitation only Accessibility What does your program provide during the residency experience? Pre-orientation Manual / handbook before arrival Orientation upon arrival Contact information and available accommodations for programs, events, and campus Staff/volunteer giving directions Staff/volunteer providing guidance to help locate facilities or activities Is your campus wheelchair accessible? Partially Accessible Accessibility Statement/Info Page https://www.trilliumartsnc.org/apartment-rental Additional Accessibility Information Trillium Arts strives to support artists of all abilities. Trillium’s campus is currently under renovation with construction plans for an accessible 30’ x 40’ studio and artist accommodations consistent with ADA standards. In the interim, Trillium Arts invites artists with disabilities to apply and staff will work to meet specific needs to the best of our current limitations. Special needs are reviewed and discussed with the applying artist on a case by case basis. A new path is being built in spring 2022 that will enable artists with mobility issues improved access the creek and firepit area. Caregiver/Aide/PCA Case by case consideration by staff Accessibility Contact Name Phil Reynolds Accessibility Contact Email phil@trilliumartsnc.org Accessibility Contact Phone Number 312-560-5506 Other Services/Aids Offered in Residency + Other Programming Service Animal dogs under 50lb. are welcome. Rabies and proof of current vaccinations is required. How much of the residency experience can artists with limited mobility participate? The participation level will vary depending upon the nature of the disability. Please briefly describe the facilities and areas of the campus that are NOT accessible. The barn rehearsal studio is currently not accessible. Housing & Accomodation Type of Housing Private housing on campus (individual apartment/cabin/house) Private housing off campus (individual apartment/cabin/house) Private bedroom in a shared housing facility on campus Shared bedroom Accessible Housing Partially Accessible (50% or more) Housing for Companion And/or Caregivers Case by case consideration Additional Housing Information Access to laundry in housing WIFI available in housing Air Conditioned Housing Heat and Cool control managed by resident Meals Provided Some meals (at least 2 meals provided) Residents have access to shared kitchen Residents have access to private kitchen Food stipend provided Additional Meals Information Vegan meal options can be requested Vegetarian meal options can be requested Gluten-free meal options can be requested Kosher and halal options can be requested Food allergies and restrictions can be accommodated Snack and beverage provided Studio & Facilities Computer/Internet Access Computer and internet connection provided in common area (shared) Computer and internet connection provided in studio area (private) Wireless Internet (WIFI) Studios/Facilities Details The choreography studio/rehearsal space is located in an 80 year old barn. Seasonal use only. The custom built sprung dance floor is 19' x 30'. Audio equipment available, no mirrors. Studios/Special Equipment Private Studios Performance/Presentation Facilities Dance Studio With Sprung Floor Drying Racks Large Sinks Washer And Dryer Tablesaw Studios/Facilities Accessibility Partially Accessible (50% or more) Studio Support/Tech Studio/facility orientation provided Studio support provided by staff On-call Studio support provided",
-      "opportunity_type": "fellowship",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Experiential Environment",
-        "Research / Prototype",
-        "Exhibition"
-      ]
-    },
-    {
-      "id": "0d3821378ec5fd274895788fee23bd18971feeab",
-      "title": "ACA Soundscape Field Station at Canaveral National Seashore",
-      "link": "https://artistcommunities.org/directory/residencies/aca-soundscape-field-station-canaveral-national-seashore",
-      "summary": "ACA Soundscape Field Station at Canaveral National Seashore is a partnership between Atlantic Center for the Arts and Canaveral National Seashore.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.913315+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "ACA Soundscape Field Station at Canaveral National Seashore Doris Leeper House in Canaveral National Seashore Soundscape Field Station logo ACA Soundscape Field Station at Canaveral National Seashore Organization Atlantic Center for the Arts New Smyrna Beach, FL, United States ACA Soundscape Field Station at Canaveral National Seashore is a partnership between Atlantic Center for the Arts and Canaveral National Seashore. It is the first of its kind in the United States dedicated to preservation of natural sound, following in the tradition of other types of successful U.S. National Park Service artist-in-residence programs located in more than 100 parks throughout the country. The goal for each artist-in-residence is to find innovative approaches that help preserve a healthy and balanced soundscape for current and future generations. This program invites sound artists, musicians, composers, field recordists, and soundscape researchers to live and work in Doris Leeper’s historic home in Canaveral National Seashore for 5 weeks. The legacy of artist and environmentalist Doris Leeper has connected Canaveral National Seashore and Atlantic Center for the Arts for many years. Doris ‘Doc’ Leeper lived in a turn of the century home (listed on the U.S. National Register of Historic Places) on the banks of the Indian River Lagoon in Eldora from 1958 to 1975 where she painted and created sculptural works. She was instrumental in the creation of Canaveral National Seashore to protect the beauty of this wild coastal habitat from development. Contact Program Website (386) 423-1753 community@atlanticcenterforthearts.org 1414 Art Center Ave. New Smyrna Beach , FL 32168 United States Residency Program Information Year Founded 2019 Context Rural Remote Residency Structure Embedded in an arts or cultural organization (including theater + gallery) Residency program within a government state or municipal partnership Embedded in a national park or land trust Embedded in historic site Residency Program Type Community-engaged Residency Program Summary Residency Length - 5 weeks Languages English Average Number of Artists in Residence at a Time 1 Collaborative Residency May apply as a team Discipline Music Electronic Arts Sound Art Environmental Arts Ecology Environmentalism/Conservation Companions Pets are not allowed Country of Residence Open to artists based anywhere in the world Family Friendly Residents granted leave during residency Spouses/partners allowed for full stay (non-collaborators) Stage of Career Any stage of career Additional Expectations/Opportunities Donate a work of art Participate in public programming Give artist talk or presentation Lead workshop for the public How does your residency program support artists? Opportunity to be in another context Immersion in new culture and/context Inspiration from natural environment Opportunities for work with the local community Application Information Additional Eligibility Information DATES Residency dates: February 11 – March 18, 2023 https://aca.submittable.com/submit/224458/2023-aca-soundscape-field-station-at-canaveral-national-seashore DEADLINE Application are due no later than June 30, 2022 at midnight Number of Artists Accepted in Most Current Year 1 Total Applicant Pool in Most Current Year 17 Artist Stipend 2400 US Dollar (USD) Travel Stipend/Material Stipends 0 US Dollar (USD) Residency Fees Grant/Scholarship/Other Funding Support Application Fee 25 US Dollar (USD) Application Type Open application Accessibility What does your program provide during the residency experience? Communication before arrival to discuss accommodations, medical conditions, or other health needs Orientation upon arrival Staff/volunteer reading information aloud Staff/volunteer giving directions Staff/volunteer providing guidance to help locate facilities or activities Contact info for accessibility requests for event/programming Is your campus wheelchair accessible? Partially Accessible Caregiver/Aide/PCA Case by case consideration by staff Accessibility Contact Name Eve Payor Accessibility Contact Email epayor@atlanticcenterforthearts.org Housing & Accomodation Type of Housing Private housing off campus (individual apartment/cabin/house) Accessible Housing ADA Compliant Housing for Companion And/or Caregivers Case by case consideration Accessible Communal Spaces ADA Compliant Additional Housing Information Access to laundry on campus No WIFI in housing Air Conditioned Housing Meals Provided Food stipend provided Studio & Facilities Computer/Internet Access Computer and internet connection provided in common area (shared) Studios/Facilities Accessibility ADA Compliant",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Sculpture",
-        "Research / Prototype"
-      ]
-    },
-    {
-      "id": "ec8188adc8ee9db39df04fe7e322dde77b791435",
-      "title": "ACA Sample Residency",
-      "link": "https://artistcommunities.org/directory/residencies/aca-sample-residency-0",
-      "summary": "Description here.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.912949+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "ACA Sample Residency A group of artists gather in a dimly lit studio. A group of panelists sit in front of an out-of-focus crowd. ACA Sample Residency Organization Artist Communities Alliance SAMPLE Description here. Contact Program Website +1 (401)-351-4320 info@artistcommunities.org Residency Program Information Year Founded 2026 Context Remote Residency Structure Stand-alone Residency Program Type Studio-based (no housing) Residency Program Summary Collaborative Residency N/A Discipline Visual Arts Writing Family Friendly Spouses/partners allowed for full stay (non-collaborators) Stage of Career Any stage of career Additional Expectations/Opportunities Donate a work of art How does your residency program support artists? Opportunity to be in another context Application Information Artist Stipend 500 US Dollar (USD) Travel Stipend/Material Stipends 300 US Dollar (USD) Residency Fees 0 US Dollar (USD) Grant/Scholarship/Other Funding Support Application Fee 0 US Dollar (USD) Application Type Open application Accessibility Is your campus wheelchair accessible? Universally designed Caregiver/Aide/PCA Housing available on campus Accessibility Contact Name Jessica Hoos Accessibility Contact Email jphoos@artistcommunities.org Housing & Accomodation Accessible Housing Universally designed Accessible Communal Spaces Universally designed Studio & Facilities Studios/Special Equipment Glass Casting Related Residency Length Open Calls Sample Open Call",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "materials": [
-        "Glass"
-      ]
-    },
-    {
-      "id": "35f576ca0c741e2c134dad94853775ed3ece95b2",
-      "title": "Abbey Scholarship in Painting",
-      "link": "https://artistcommunities.org/directory/residencies/abbey-scholarship-painting",
-      "summary": "Abbey Awards offers residencies for painters at the British School at Rome, selected from an annual submission, open to UK and US citizens and residents. Artists of all nationalities who have lived in the UK or US for 5 years are eligible to apply.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.911975+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "Abbey Awards offers residencies for painters at the British School at Rome, selected from an annual submission, open to UK and US citizens and residents. Artists of all nationalities who have lived in the UK or US for 5 years are eligible to apply.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "7c84cef5a2a756869bd5324e253f0f0339b6d19b",
-      "title": "Abbey Foundation Studio Grant",
-      "link": "https://artistcommunities.org/directory/residencies/abbey-foundation-studio-grant",
-      "summary": "Beginning in 2025, The Abbey Foundation will begin to offer 6 month residencies for day use of the 850 square foot studio space. There is also a screened in area attached to the indoor studio which is available for large scale works.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.911054+00:00",
-      "deadline": null,
-      "tags": [
-        "grant",
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "Beginning in 2025, The Abbey Foundation will begin to offer 6 month residencies for day use of the 850 square foot studio space. There is also a screened in area attached to the indoor studio which is available for large scale works.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified"
-    },
-    {
-      "id": "a8f8ec9215fa469dd4228fa626a3a542092480ce",
-      "title": "a/p Residency",
-      "link": "https://artistcommunities.org/directory/residencies/ap-residency",
-      "summary": "For 20 years, Proyecto´ace has welcomed thousands of artists from around the world.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.910535+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "a/p Residency Zuza Dyrda (Poland) Tomasz Matczak (Poland) Myles Calvert (Canada) Residents in our workshop Participants in our Lithobaires programme a/p Residency Organization ´ace Ciudad de Buenos Aires, C, Argentina For 20 years, Proyecto´ace has welcomed thousands of artists from around the world. This year, we are excited to launch a/p Residency (artist proof Residency), a new and immersive program where printmakers of all levels can explore, create, and grow in a supportive and inspiring environment. Why is a/p Residency different? Most residencies imply long stays, complex applications, or high costs. a/p Residency is different: we’ve designed it to be flexible, welcoming, and accessible. space to explore and create open to all levels, from aspiring printmakers to seasoned artists work at your own pace, with guidance when you need it connect with a vibrant community in one of the world’s most exciting cities Who is this for? Whether you’re taking your first steps in printmaking or looking to refine your craft, this residency is designed for you. Printmakers and visual artists looking for dedicated studio time Educators and creative professionals eager to develop new techniques Artists new to residencies who want a welcoming, support What will you get? This is a space to grow, experiment, and connect. Freedom to experiment with new techniques at your own pace Feedback & mentorship in a relaxed, supportive setting A community of like-minded artists—connect, share, and collaborate Cultural outings and time to explore Buenos Aires Lunches (Lodging not included) Contact Program Website +541145513218 info@proyectoace.org Conesa 667 1426 Ciudad de Buenos Aires Ciudad Autónoma de Buenos Aires Argentina Residency Program Information Year Founded 2005 Context Urban Residency Structure Embedded in an arts or cultural organization (including theater + gallery) Associated with a foundation Embedded in intentional community Residency Program Type Studio-based (no housing) Thematic Research Residency Program Summary Residency Length - 4 weeks Languages English Spanish Portuguese Average Number of Artists in Residence at a Time 8 Collaborative Residency Must apply and be accepted individually Discipline Art Education Book Arts Drawing Illustration Paper Arts Photography Printmaking Companions Pets are not allowed Country of Residence Open to artists based anywhere in the world Family Friendly N/A Stage of Career Any stage of career How does your residency program support artists? Opportunity to be in another context Opportunity to travel Immersion in new culture and/context Research support Art production support Access to studio space to create new work Access to equipment, specialized facilities and/or technical support Access to training on new artistic techniques and/or apprenticeship Inspiration from cultural context Professional development support and/or trainings Opportunities to develop relationships with local or regional artists/arts organizations Opportunities to collaborate with other artists/residents Opportunities to develop relationships with other artists/residents Application Information Additional Eligibility Information Whether you’re taking your first steps in printmaking or looking to refine your craft, this residency is designed for you: Printmakers and visual artists looking for dedicated studio time Educators and creative professionals eager to develop new techniques Artists new to residencies who want a welcoming, supportive environment Those combining art with travel—experience Buenos Aires while creating For more information, please visit this link . Artist Stipend Travel Stipend/Material Stipends Residency Fees 1600 US Dollar (USD) Fee Details This program has a reduced fee, in order to make it easier for applicants of all levels to come to Buenos Aires and spend a dedicated time and space in our workshop to produce new work and learn print media techniques from our professional team of artists and educators. What will you get? This is way more than just studio access—it’s a space to grow, experiment, and connect. Freedom to experiment with new techniques at your own pace Feedback & mentorship in a relaxed, supportive setting A community of like-minded artists—connect, share, and collaborate Cultural outings and time to explore Buenos Aires Lunches (Lodging not included) Grant/Scholarship/Other Funding Support Application Fee 0 US Dollar (USD) Application Type Open application Accessibility What does your program provide during the residency experience? Pre-orientation Communication before arrival to discuss accommodations, medical conditions, or other health needs Orientation upon arrival Contact information and available accommodations for programs, events, and campus Is your campus wheelchair accessible? Inaccessible Caregiver/Aide/PCA Housing available off campus Accessibility Contact Name Andrés Knob Accessibility Contact Email info@proyectoace.org Housing & Accomodation Type of Housing Private housing off campus (individual apartment/cabin/house) Private bedroom in a shared housing facility on campus Accessible Housing N/A Accessible Communal Spaces Inaccessible Meals Provided Some meals (at least 2 meals provided) Additional Meals Information Vegetarian meal options can be requested Snack and beverage provided Studio & Facilities Computer/Internet Access Wireless Internet (WIFI) Studios/Facilities Details All the information about our professionally-equipped workshop can be found by clicking in this link . Studios/Special Equipment Shared Studios Dedicated Studio/Shop Technicians - Full Time Exhibition / Installation Space Performance/Presentation Facilities Printers + Scanner Printmaking Workspaces Book Arts Facilities Etching Press Drying Racks Aquatint Box Paper Soaking Sinks Acid Room Silkscreen Studio Lithography Studio Light Tables Large Sinks Studio Support/Tech Studio/facility orientation provided Studio support provided by staff Studio support provided by dedicated tech Tech hours Studios/facilities Details Air Conditioned",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Installation",
-        "Exhibition",
-        "Research / Prototype"
-      ]
-    },
-    {
-      "id": "4f3d73493852d008ced1e8e0896672ae505ac323",
-      "title": "A Studio in the Woods",
-      "link": "https://artistcommunities.org/directory/residencies/studio-woods",
-      "summary": "Movement is essential to life, but sometimes a person, community, or species is compelled to leave their home. This raises complex questions: what do you take with you and what gets left behind?",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.910453+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": "West",
-      "kind": "opportunity",
-      "description": "Movement is essential to life, but sometimes a person, community, or species is compelled to leave their home. This raises complex questions: what do you take with you and what gets left behind?",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "materials": [
-        "Wood"
-      ]
-    },
-    {
-      "id": "9e9fd9e057b83bf34397d143f0e435c0f038b25a",
-      "title": "6okken Residency",
-      "link": "https://artistcommunities.org/directory/residencies/6okken-residency",
-      "summary": "6okken is an artist-run residency in Oishi, a small village on the north shore of Lake Kawaguchi at the foot of Mt. Fuji, about two hours from Tokyo by bus. Six houses stand together, and the artists who run 6okken live and work in the same cluster.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.909482+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "6okken is an artist-run residency in Oishi, a small village on the north shore of Lake Kawaguchi at the foot of Mt. Fuji, about two hours from Tokyo by bus. Six houses stand together, and the artists who run 6okken live and work in the same cluster.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "6b37f82999719302676a64c97cac6d7e41425401",
-      "title": "2027 Eutopia Art Residencies in Greece",
-      "link": "https://artistcommunities.org/directory/residencies/2027-eutopia-art-residencies-greece",
-      "summary": "Eutopia — from the Greek εὖ (good) and τόπος (place). Not a utopia. A real place, with real conditions, designed for the kind of creative work that requires time, atmosphere, and human connection.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.908696+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": "International",
-      "kind": "opportunity",
-      "description": "Eutopia — from the Greek εὖ (good) and τόπος (place). Not a utopia. A real place, with real conditions, designed for the kind of creative work that requires time, atmosphere, and human connection.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified"
-    },
-    {
-      "id": "35ba3594e62698388b765767dfd31bce072a1bb2",
-      "title": "2027 Edgar Heap of Birds Family Artist Residency",
-      "link": "https://artistcommunities.org/directory/residencies/2027-edgar-heap-birds-family-artist-residency",
-      "summary": "The Tyler School of Art and Architecture invites applications for a spring 2027 residency in the Art Department, which encompasses undergraduate and graduate programs in Ceramics, Fibers and Material Studies, Glass, Metals/Jewelry/CAD-CAM, Painting, Photography, Printmaking, and Sculpture.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.907585+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "The Tyler School of Art and Architecture invites applications for a spring 2027 residency in the Art Department, which encompasses undergraduate and graduate programs in Ceramics, Fibers and Material Studies, Glass, Metals/Jewelry/CAD-CAM, Painting, Photography, Printmaking, and Sculpture.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Sculpture"
-      ],
-      "materials": [
-        "Ceramic",
-        "Metal",
-        "Glass",
-        "Textile"
-      ]
-    },
-    {
-      "id": "760d6a40812f11e1d4b0d0152e1fd749a6956888",
-      "title": "2026 Spring/Summer Ceramics Artist Residency Program",
-      "link": "https://artistcommunities.org/directory/residencies/2026-springsummer-ceramics-artist-residency-program",
-      "summary": "The Eureka Springs School of the arts is looking for practicing ceramics artists who are seeking focused time to refine their skills, create work and/or explore new avenues within their medium.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.906709+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "The Eureka Springs School of the arts is looking for practicing ceramics artists who are seeking focused time to refine their skills, create work and/or explore new avenues within their medium.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "materials": [
-        "Ceramic"
-      ]
-    },
-    {
-      "id": "594cc69406d24baf297e93f627b50657cccdf701",
-      "title": "2026 Mentored Woodworking Residency with Doug Stowe",
-      "link": "https://artistcommunities.org/directory/residencies/2026-mentored-woodworking-residency-doug-stowe",
-      "summary": "The Eureka Springs School of the Arts is looking for practicing woodworkers and craftspeople seeking focused time to refine their abilities, create new work, and expand their knowledge in a Mentored Residency under Master Woodcrafter, Doug Stowe.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.905714+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "The Eureka Springs School of the Arts is looking for practicing woodworkers and craftspeople seeking focused time to refine their abilities, create new work, and expand their knowledge in a Mentored Residency under Master Woodcrafter, Doug Stowe.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "materials": [
-        "Wood"
-      ]
-    },
-    {
-      "id": "1675a02101a752d6c398ac2b8de84ba6c53623bc",
-      "title": "2025 Oolite Arts Live.In.Art Residency Program",
-      "link": "https://artistcommunities.org/directory/residencies/2025-oolite-arts-liveinart-residency-program",
-      "summary": "The Oolite Arts’ Live.In.Art Residency Program provides artists with the time, space, and resources to reach new levels of excellence.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.904914+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "2025 Oolite Arts Live.In.Art Residency Program 2025 Oolite Arts Live.In.Art Residency Program Organization Oolite Arts Miami Beach, FL, United States The Oolite Arts’ Live.In.Art Residency Program provides artists with the time, space, and resources to reach new levels of excellence. Oolite Residents receive a live/work space in the heart of South Beach, in addition to critical connections with arts leaders, exhibition opportunities, and financial resources that can lead to career-changing opportunities, and a community where artists can learn from each other and experiment with new work. Oolite will subsidize 2/3 of the monthly rent, and each resident artist will pay $600 per month, plus electricity and Wifi. The studio apartment is in a MiMo-era building with onsite laundry. No pets or smoking. Program Benefits Access to a 475 sq. ft. studio apartment in the heart of South Beach. Resident artist will pay monthly rent of $600 plus electricity and Wifi. Studio apartment is located one block from Oolite Arts main office on Lincoln Road. Walking distance to shops, restaurants, local transportation, etc. Use of Oolite facilities including a flex lounge, Printshop, and large format inkjet printer. Opportunity to engage with local, national and international curators, artists, as well as participate in studio visits, exhibitions, public programs, and community outreach initiatives. Additional alumni opportunities at the completion of the program Oolite Arts Live.in.Art Residency Program does not cover travel, or visa costs. Contact Program Website 305.674.8278 info@oolitearts.org 924 Lincoln Road, Ste. 205 Miami Beach , FL 33139 United States Residency Program Information Year Founded 1984 Context Urban Residency Structure Stand-alone Residency Program Type Studio-based (with housing) Residency Program Summary Residency Length - 1 year Languages English Spanish Average Number of Artists in Residence at a Time 8 Collaborative Residency May apply as a team Discipline Visual Arts Companions Pets are not allowed Country of Residence Open to artists based anywhere in the world Family Friendly N/A Stage of Career Any stage of career Additional Expectations/Opportunities Participate in public programming Participate in open studio with fellow residents Lead workshop for the public Lead workshop for fellow residents How does your residency program support artists? Immersion in new culture and/context Access to studio space to create new work Inspiration from natural environment Inspiration from cultural context Professional development support and/or trainings Opportunities to collaborate with local or regional artists/arts organizations Opportunities to collaborate with other artists/residents Opportunities to develop relationships with other artists/residents Opportunities for work with the local community Opportunities to exhibit or perform new work Application Information Additional Eligibility Information Eligibility and Requirements Please apply only if you are a practicing artist who is: Is in need of space to live and develop their practices and are committed to actively engage in Oolite Arts programming. Has the ability to commit to participating in exhibitions, public programming, studio visits, and our community outreach initiatives. Is seeking to engage in Miami’s artist community and take advantage of Miami’s cultural offerings. Number of Artists Accepted in Most Current Year 0 Total Applicant Pool in Most Current Year 0 Artist Stipend Travel Stipend/Material Stipends Residency Fees Grant/Scholarship/Other Funding Support Application Fee 0 US Dollar (USD) Application Type Open application Accessibility What does your program provide during the residency experience? Communication before arrival to discuss accommodations, medical conditions, or other health needs Orientation upon arrival Contact information and available accommodations for programs, events, and campus Staff/volunteer reading information aloud Is your campus wheelchair accessible? ADA Compliant Caregiver/Aide/PCA N/A Accessibility Contact Name Deborah Domenech Accessibility Contact Email hr@oolitearts.org Accessibility Contact Phone Number 305.674.8278 Housing & Accomodation Type of Housing Private housing on campus (individual apartment/cabin/house) Accessible Housing N/A Housing for Companion And/or Caregivers N/A Accessible Communal Spaces ADA Compliant Additional Housing Information Access to laundry in housing WIFI available in housing Air Conditioned Housing Meals Provided N/A Additional Meals Information N/A Studio & Facilities Computer/Internet Access Wireless Internet (WIFI) Studios/Facilities Details Access to a 475 sq. ft. studio apartment in the heart of South Beach. Resident artist will pay monthly rent of $600 plus electricity and Wifi. Studio apartment is located one block from Oolite Arts main office on Lincoln Road. Walking distance to shops, restaurants, local transportation, etc. Use of Oolite facilities including a flex lounge, Printshop, and large format inkjet printer. Studios/Special Equipment Private Studios Exhibition / Installation Space Printers + Scanner Printmaking Workspaces Drying Racks Silkscreen Studio Studios/Facilities Accessibility ADA Compliant Studio Support/Tech Studio support provided by staff Air Conditioned Related Residency Length Open Calls - 1 year 2025 Oolite Arts Live.In.Art Residency Program",
-      "opportunity_type": "residency",
-      "location_mode": "onsite",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Installation",
-        "Exhibition"
-      ]
-    },
-    {
-      "id": "9ec68c1fc5cec8ead414ffacd776ab80367ea4e4",
-      "title": "2025 Artist & Writer Residencies at Gibraltar Point, Toronto Island",
-      "link": "https://artistcommunities.org/directory/residencies/2025-artist-writer-residencies-gibraltar-point-toronto-island",
-      "summary": "Are you an artist or writer seeking a space to focus on your next project? Look no further! We're thrilled to share that we have just opened applications for self-directed residencies for 2025.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.903973+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "Are you an artist or writer seeking a space to focus on your next project? Look no further! We're thrilled to share that we have just opened applications for self-directed residencies for 2025.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "a30b823244d6fbe810fccb79be8e5dba0def1e48",
-      "title": "100 West - Corsicana Artist & Writer Residency",
-      "link": "https://artistcommunities.org/directory/residencies/100-west-corsicana-artist-writer-residency",
-      "summary": "CORSICANA ARTIST & WRITER RESIDENCY supports the creation and presentation of art and literature with generous provisions and historic space. Founded in 2012 at 100 West, and organized in 2017 as a 501(c)(3) nonprofit.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.903033+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "CORSICANA ARTIST & WRITER RESIDENCY supports the creation and presentation of art and literature with generous provisions and historic space. Founded in 2012 at 100 West, and organized in 2017 as a 501(c)(3) nonprofit.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "7ae666688d77d03f40ea7921ca6ba13c790fafe4",
-      "title": "Kathmandu International Artist in Residency (KIAR 2027)",
-      "link": "https://artistcommunities.org/directory/residencies/kathmandu-international-artist-residency-kiar-2027",
-      "summary": "Nestled between India and China, Nepal is a land of breathtaking landscapes, rich traditions, and diverse cultures. Home to the majestic Himalayas—including Mount Everest—Nepal offers everything from subtropical valleys with banana trees to alpine forests with grazing yaks.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.901962+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": "International",
-      "kind": "opportunity",
-      "description": "Nestled between India and China, Nepal is a land of breathtaking landscapes, rich traditions, and diverse cultures. Home to the majestic Himalayas—including Mount Everest—Nepal offers everything from subtropical valleys with banana trees to alpine forests with grazing yaks.",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "a8c98d63ee1570875cde11d30f884dc608b561da",
-      "title": "Kala Yatra Artist Residency, Nepal, 2026-27",
-      "link": "https://artistcommunities.org/directory/residencies/kala-yatra-artist-residency-nepal-2026-27",
-      "summary": "Kala Yatra invites applications for its concept-driven, community-engaged artist residency program in Kathmandu, Nepal.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.901284+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "Kala Yatra Artist Residency, Nepal, 2026-27 Open Call for Artist Residency, 2026 - Kala Yatra Artist Collective, Nepal. Kala Yatra Artist Residency, Nepal, 2026-27 Organization Kala Yatra Artist Collective Kathmandu, Nepal Kala Yatra invites applications for its concept-driven, community-engaged artist residency program in Kathmandu, Nepal. Rooted in socially relevant practice and cross-cultural dialogue, Kala Yatra is a not-for-profit, artist-run collective offering space for reflection, experimentation, and transformation across disciplines. What residents receive: • Flexible self-funded residencies (2 weeks–1+ month) • Private self-catering accommodation with shared spaces • Opportunities for exhibitions, open studios, talks, or non-productive reflection • Access to a diverse, supportive art community • Possibility of reduced fees for SAARC artists • Open to visual artists, writers, performers, curators, filmmakers, architects, musicians & more Residency Fee Structure: € 200 (two weeks / 14 Days) € 400 (a month/ 30 Days) € 300 (a month/ 30 Days - for SAARC Artist)* *We offer promotional or reduced residency fee exclusively to artists who are both residents and citizens of SAARC countries (Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, and Sri Lanka). Contact Program Website connect@kalayatra.org Imadol 4 Kathmandu 44770 Nepal Residency Program Information Year Founded 2025 Context Urban Residency Structure Stand-alone Residency Program Type Studio-based (with housing) Community-engaged Research Residency Program Summary Residency Length - 2 months Languages English Hindi Other Average Number of Artists in Residence at a Time 3 Collaborative Residency Must apply and be accepted individually Discipline Acting Architecture Art History Augmented Reality Book Arts Ceramics/Clay Arts/Pottery Choreography Costume/Fashion Design Digital Media Documentary Drawing Ecology Electronic Arts Environmental Arts Fiction Film Fine Metals/Jewelry Graphic Design Illustration Installation Arts Interdisciplinary Arts Journalism Literature Mixed Media Moving Image Multimedia Arts Music New Genres Nonfiction Painting Performance Art Photography Poetry Public Art Sculpture Social Practice Sound Art Storytelling Theater Visual Arts Companions Pets are not allowed Country of Residence Open to artists based anywhere in the world Family Friendly Spouses/partners allowed for full stay (non-collaborators) Stage of Career Any stage of career Additional Expectations/Opportunities N/A Participate in open studio with fellow residents Give artist talk or presentation Lead workshop for the public Other How does your residency program support artists? Opportunity to be in another context Opportunity to travel Immersion in new culture and/context Unstructured time Access to studio space to create new work Inspiration from natural environment Inspiration from cultural context Opportunities to develop relationships with local or regional artists/arts organizations Opportunities to collaborate with local or regional artists/arts organizations Opportunities to collaborate with other artists/residents Opportunities to develop relationships with other artists/residents Opportunities for work with the local community Opportunities to exhibit or perform new work Other Application Information Additional Eligibility Information Your application must contain the following: 1. Artist statement 2. Website Link or Instagram Link or Portfolio (recent works - maximum 10 in PDF format) 4. Copy of valid Passport and Application form Please read all the residency program details and guidelines before submitting your application. You can mail your application to: connect@kalayatra.org Number of Artists Accepted in Most Current Year 3 Artist Stipend 0 US Dollar (USD) Travel Stipend/Material Stipends 0 US Dollar (USD) Residency Fees 400 Euro (EUR) Fee Details Residency Fee Structure € 200 (two weeks / 14 Days) € 400 (a month/ 30 Days) € 300 ( a month/ 30 Days - for SAARC Artist)* *We offer promotional or reduced residency fee exclusively to artists who are both residents and citizens of SAARC countries (Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, and Sri Lanka). Grant/Scholarship/Other Funding Support 0 US Dollar (USD) Application Fee 0 US Dollar (USD) Application Type Open application Accessibility What does your program provide during the residency experience? Manual / handbook before arrival Orientation upon arrival Contact info for accessibility requests for event/programming Is your campus wheelchair accessible? Inaccessible Caregiver/Aide/PCA N/A Accessibility Contact Name Raju GC Accessibility Contact Email connect@kalayatra.org Housing & Accomodation Type of Housing Private housing on campus (individual apartment/cabin/house) Accessible Housing N/A Housing for Companion And/or Caregivers Housing available Accessible Communal Spaces Universally designed Additional Housing Information WIFI available in housing Housekeeping services Other Meals Provided No meals are provided Additional Meals Information N/A Studio & Facilities Computer/Internet Access Wireless Internet (WIFI) Studios/Special Equipment Shared Studios Studios/Facilities Accessibility Universally designed",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Installation",
-        "Exhibition",
-        "Public Art",
-        "Sculpture",
-        "Research / Prototype"
-      ],
-      "materials": [
-        "Ceramic",
-        "Metal"
-      ]
-    },
-    {
-      "id": "08c6ab749de396f966b6811c7cb37ad2361a6935",
-      "title": "Arts/Industry Residency",
-      "link": "https://artistcommunities.org/directory/residencies/artsindustry-residency",
-      "summary": "For more than fifty years, Arts/Industry has been connecting artists with the resources, technology, and materials of Kohler Co., and providing a place to explore new ideas, processes, and perspectives. Artists from all disciplines are encouraged to apply.",
-      "source": "Artist Communities Alliance",
-      "published": "2026-12-10T23:42:07.900219+00:00",
-      "deadline": null,
-      "tags": [
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "For more than fifty years, Arts/Industry has been connecting artists with the resources, technology, and materials of Kohler Co., and providing a place to explore new ideas, processes, and perspectives. Artists from all disciplines are encouraged to apply.",
-      "opportunity_type": "residency",
+      "description": "U.S. National Deadline: January 31, 2027 – The Georgia Merit Art Contest Series, hosted by ArtParty Inc., is a monthly skill-based art competition awarding a $2,000 USD prize per monthly contest. Artists are invited to enter an open theme (“Best or Favorite Work”) with no assigned prompts…",
       "location_mode": "not_specified",
       "required_roles": [
         "Artist"
@@ -1012,48 +473,6 @@
       ]
     },
     {
-      "id": "0a28491c0e44df212480381cbdcfb143cad62e38",
-      "title": "Accade lentamente — The 4th Contemporary Art Exchange Exhibition in Italy",
-      "link": "https://artdeadline.com/ops/isolart/",
-      "summary": "International Deadline: January 1, 2027 – Accade lentamente: The 4th Contemporary Art Exchange Exhibition in Italy will take place at Palazzo Bellini (Florence, Italy) from in January 2027. Artists from around the world are invited to submit work. The exhibition explores changes…",
-      "source": "ArtDeadline",
-      "published": "2026-12-05T00:09:39+00:00",
-      "deadline": "2027-01-01",
-      "tags": [
-        "opportunity"
-      ],
-      "region": "International",
-      "kind": "opportunity",
-      "description": "International Deadline: January 1, 2027 – Accade lentamente: The 4th Contemporary Art Exchange Exhibition in Italy will take place at Palazzo Bellini (Florence, Italy) from in January 2027. Artists from around the world are invited to submit work. The exhibition explores changes…",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
-      ]
-    },
-    {
-      "id": "efad5cabf9f5547860b09d28f53e0f4265aaef65",
-      "title": "Growing a Fantasy: Call for Art",
-      "link": "https://artdeadline.com/ops/arc/",
-      "summary": "International Deadline: December 15, 2026 – ARC Gallery is looking for artists who build worlds with urgency and ritual, and who need their worlds to be true and act as if they are. Bring us the one you have been growing in secret, and show us what it does once it has room to grow…",
-      "source": "ArtDeadline",
-      "published": "2026-12-03T08:00:01+00:00",
-      "deadline": "2026-12-15",
-      "tags": [
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: December 15, 2026 – ARC Gallery is looking for artists who build worlds with urgency and ritual, and who need their worlds to be true and act as if they are. Bring us the one you have been growing in secret, and show us what it does once it has room to grow…",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
       "id": "de34314ada33dcefb86bea287b0e2916195a6a3d",
       "title": "Opportunities in December 2026",
       "link": "https://hyperallergic.com/opportunities-in-december-2026/",
@@ -1132,29 +551,6 @@
       ]
     },
     {
-      "id": "5f08df890209c78445af3fdf56717ddea235084a",
-      "title": "AWA 2027 National Juried Museum Exhibition at Brookgreen Gardens",
-      "link": "https://artdeadline.com/ops/awa/",
-      "summary": "International Deadline: December 10, 2026 - American Women Artists announces its 12th museum exhibition as part of the 25 in 25 campaign, an initiative to have 25 museum shows for women artists over 25 years, thereby better recognizing the work...",
-      "source": "ArtDeadline",
-      "published": "2026-11-01T08:00:24+00:00",
-      "deadline": "2026-12-10",
-      "tags": [
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: December 10, 2026 - American Women Artists announces its 12th museum exhibition as part of the 25 in 25 campaign, an initiative to have 25 museum shows for women artists over 25 years, thereby better recognizing the work...",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
-      ]
-    },
-    {
       "id": "1902e9c4e3734304968a61f7c901f7cb4f3517aa",
       "title": "Advice for Finding Opportunities and Building Community from NYFA Coach LuLu Meng",
       "link": "https://www.nyfa.org/knowledge-base/advice-for-finding-opportunities-and-building-community-from-nyfa-coach-lulu-meng/",
@@ -1190,18 +586,16 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . The 25 Best Art Books of 2026 Elaine de Kooning, Escape Artist The Best Memes of 2026 The Memes That Got Us Through 2026 The 50 Best New York City Art Exhibitions of 2026 Sponsored Create New Knowledge at Emily Carr University of Art + Design ECU’s MFA and MDes programs empower artists and designers to challenge established thinking and engage with the most pressing questions of our time. Sponsored American University Multidisciplinary MFA in Studio Art, Washington DC As part of an R1 research university, American University pairs guaranteed financial support and competitive research grants with 24/7 private, sunlit studios.",
+      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card The 25 Best Art Books of 2026 Elaine de Kooning, Escape Artist The Best Memes of 2026 Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027. Sponsored “Full Throttle”: Examining the Car in Contemporary Art A new publication from the National Gallery of Australia explores power, identity, consumption, and connection through the automobile.",
       "opportunity_type": "grant_or_funding",
       "location_mode": "not_specified",
       "required_roles": [
-        "Designer",
         "Artist"
       ],
       "project_types": [
         "Installation",
         "Exhibition",
-        "Public Art",
-        "Research / Prototype"
+        "Public Art"
       ]
     },
     {
@@ -1240,15 +634,13 @@
       ],
       "region": null,
       "kind": "opportunity",
-      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . The 25 Best Art Books of 2026 Elaine de Kooning, Escape Artist The Best Memes of 2026 The Memes That Got Us Through 2026 The 50 Best New York City Art Exhibitions of 2026 Sponsored Create New Knowledge at Emily Carr University of Art + Design ECU’s MFA and MDes programs empower artists and designers to challenge established thinking and engage with the most pressing questions of our time. Sponsored American University Multidisciplinary MFA in Studio Art, Washington DC As part of an R1 research university, American University pairs guaranteed financial support and competitive research grants with 24/7 private, sunlit studios.",
+      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card The 25 Best Art Books of 2026 Elaine de Kooning, Escape Artist The Best Memes of 2026 Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027. Sponsored “Full Throttle”: Examining the Car in Contemporary Art A new publication from the National Gallery of Australia explores power, identity, consumption, and connection through the automobile.",
       "opportunity_type": "fellowship",
       "location_mode": "not_specified",
       "required_roles": [
-        "Designer",
         "Artist"
       ],
       "project_types": [
-        "Exhibition",
         "Research / Prototype"
       ],
       "materials": [
@@ -1278,6 +670,27 @@
       ]
     },
     {
+      "id": "60de2f8c820395a2e63e43298476539a44a26545",
+      "title": "Texas A&M Funded Artist in Residence",
+      "link": "https://artdeadline.com/ops/texas-am/",
+      "summary": "International Deadline: January 24, 2027 – The College of Performance, Visualization and Fine Arts at Texas A&M University invites applications for its Artist in Residence Program, a one-month program supporting the creation of a new work while in residence at the college. Honorarium, housing…",
+      "source": "ArtDeadline",
+      "published": "2026-08-27T06:58:44+00:00",
+      "deadline": "2027-01-24",
+      "tags": [
+        "opportunity",
+        "residency"
+      ],
+      "region": "South",
+      "kind": "opportunity",
+      "description": "International Deadline: January 24, 2027 – The College of Performance, Visualization and Fine Arts at Texas A&M University invites applications for its Artist in Residence Program, a one-month program supporting the creation of a new work while in residence at the college. Honorarium, housing…",
+      "opportunity_type": "residency",
+      "location_mode": "not_specified",
+      "required_roles": [
+        "Artist"
+      ]
+    },
+    {
       "id": "6b5a332e77716afb01da82edc537f1b434c7367b",
       "title": "UT Austin’s Harry Ransom Center Provides Funded Fellowships in the Arts and Humanities",
       "link": "https://hyperallergic.com/ut-austins-harry-ransom-center-provides-funded-fellowships-in-the-arts-and-humanities/",
@@ -1291,542 +704,15 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . The 25 Best Art Books of 2026 Elaine de Kooning, Escape Artist The Best Memes of 2026 The Memes That Got Us Through 2026 The 50 Best New York City Art Exhibitions of 2026 Sponsored Create New Knowledge at Emily Carr University of Art + Design ECU’s MFA and MDes programs empower artists and designers to challenge established thinking and engage with the most pressing questions of our time. Sponsored American University Multidisciplinary MFA in Studio Art, Washington DC As part of an R1 research university, American University pairs guaranteed financial support and competitive research grants with 24/7 private, sunlit studios.",
+      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card The 25 Best Art Books of 2026 Elaine de Kooning, Escape Artist The Best Memes of 2026 Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027. Sponsored “Full Throttle”: Examining the Car in Contemporary Art A new publication from the National Gallery of Australia explores power, identity, consumption, and connection through the automobile.",
       "opportunity_type": "fellowship",
       "location_mode": "onsite",
       "required_roles": [
-        "Designer",
         "Artist"
       ],
       "project_types": [
-        "Exhibition",
         "Research / Prototype"
       ]
-    },
-    {
-      "id": "b2d70494f6cd6e97cc6bea7865ab04c3c062ae69",
-      "title": "DUMBO Decked Out",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Augenblick Studios and Katie Wendt · Projection · Manhattan Bridge Anchorage at Anchorage Place between Water Street and Front Street and at Adams Street between Water Street and Front Street as well as onto the Brooklyn-Queens Expressway at Project Street and Jay Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "e96a97e2011945fe93d614fda6e2c98c68fea05c",
-      "title": "Chromatic Rhythm",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Vanesa Alvarez Diaz · Mural · Troy Avenue between Prospect Place and St Marks Place, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "88c5ce1f3f0670cdfead3e9b944cdcf462351fe4",
-      "title": "Day by Day",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Marc-Olivier Lamothe · Signage · Flatbush Avenue busway between Atlantic Avenue and Park Place, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "8e7319da2956793d4c21ccaa5c3ad9449df845f1",
-      "title": "Plant it Forward",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Husam Ghanem + Ahmad Talat · Vinyl Display Structure · St. Andrews Plaza at Centre and Duane Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3b998180392e60ae5f1219f1c147f3efc4106361",
-      "title": "Clouds",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Olaf Breuning · Sculpture · Broadway Boulevard Plaza between 39th Street and 40th Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "96f4e8da6d11e3961378dd44ddeed37046433a6a",
-      "title": "AQUA COSMOS: The Hudson Canyon",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Anita Glesta · Projection · Brooklyn Bridge abutment at Brooklyn Bridge Park, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "34a8475b18f9e01e307e5f3f13d2f95f875d98bc",
-      "title": "Public Address",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Alex Strada · Signage · Various Streetlight poles and drive rails, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "86e12310e0f93479fe534eb56ba6b9e43544ecaf",
-      "title": "NYC In Motion: NYC Art Stop Letters",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Grace Park · Digital Illustration · Summer Streets routes, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "81a9ffa01e4264eb3c2f2b5034ea355c618f9294",
-      "title": "Saturation: NYC Art Stop Letters",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Amanda Lobos · Digital Illustration · Summer Streets routes, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "701aad8ab5f9c09d15e48acb3fe8a32030024fc1",
-      "title": "Shakespeare Step Street",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Fiona Agababian · Mural · West 167th street between Anderson Avenue and Shakespeare Avenue, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "e022a105cf1ece23b9c6a4ba0400a9044e0ba73f",
-      "title": "The Bower",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Elsa Ponce · Sculpture · Foley Square, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "e4e8a29c0ca1eab2be21155a15886c08f9c5111c",
-      "title": "Big Spinning Wheels",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Josh Cohen · Sculpture · 31st and Vernon Blvd, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "30cc02f9141b564f4be815190c113de8882e8075",
-      "title": "Tropical Passage",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Nancy Mendez · Mural · Stairwell at West 168th Street Step Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "c1f692cd5d8e1025b044c53805834ee9df0fb2f1",
-      "title": "4 Windows",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Stereotank · Sculpture · SE Corner of West 110th Street & Columbus Avenue, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "a4df78455ad8470ffa0ff759185e90965632ecec",
-      "title": "Island Layers",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Cindy Lozito · Mural · Park Avenue between East 168th and 169th Streets, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "16d32613094a815161ee452f1cf1e646c2f625be",
-      "title": "See You on the Greenway",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Laura Alvarez · Mural · Depot Pl, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "4c3356df0d33acaf32bc5f5012e47f66e136c352",
-      "title": "Threads",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Sage Cotignola · Mural · Tranto Pl, between Walker St and Hooker Pl, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "75422872d152813e583731303adabb9e38a9db5f",
-      "title": "Bead Maze",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Fashion Institute of Technology with Scale Rule · Sculpture · University Plaza between 13th and 14th Streets, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "2b31765dcf0121f83191cb64116fbbdbfa6878cc",
-      "title": "Becoming",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Kevin Cincotta · Asphalt Mural and Barrier Mural · McGuinness Boulevard and Driggs Avenue, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "b860df682bdffe56586c9e08a65d8d9ba6b96714",
-      "title": "Side by Side",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Ellie Balk · Wall Mural · Hudson Boulevard West between 36th and 37th Streets, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "638a8273d685fe64ff8910c23f314d88d497c468",
-      "title": "Myrtle Meadows",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Sophia Livecchi · Asphalt Mural · 55-46 Myrtle Avenue,58-02 Myrtle Avenue, 58-01 Myrtle Avenue,60-40 Myrtle Avenue, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "7229ec3a85e193966b1638f9339f1a3d09ce25d7",
-      "title": "Little Senegal Mural",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Matthew Vidmar · Asphalt Mural · 7th Avenue, St. Nicholas Avenue, and West 116th Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "090f466caf52a10235908680c4e3a2d3c1e5112a",
-      "title": "Buckyball",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Leo Villareal · Asphalt Mural · 14th Street Square (14th Street at Ninth Ave), New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "53bb6168b528e95c307af763377abf779018000d",
-      "title": "Urban Flow",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Dasic Fernandez · Asphalt Mural · Little Sixth Avenue between Spring St & Dominick St (Hudson Square Plaza), New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "b06d0347a1d2cc3f91d3318db0367e4e8262b6c0",
-      "title": "The Runway Routine",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Cazorla + Saleme · Asphalt Mural · Garment District Plazas, Broadway between 39th and 40th Streets, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "7d399e3471bb5bc0c0a7452f743659935234c16a",
-      "title": "A Day in the Life",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Jasminia Otero & Christopher Rios · Pedestrian Tunnel Mural · Mosholu Parkway Pedestrian Pathways - by entrance to the Grand Concourse, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "0d2965ded42dac619b6e66b78a598adc5b21492b",
-      "title": "Art of the Game",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Gabriel Lester · Sculpture · Paseo Park, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "ef0d4209bddfa8e35f71b77c2f35a066ece08bf2",
-      "title": "Brooklyn Blossoms",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Carla Torres · Asphalt Mural · Pearl Street between Fulton Street and Willoughby Street, Jay Street between Willoughby Street and Johnson Street, Bridge Street between Fulton Street and Willoughby Street, Hoyt Street between Livingston Street and Fulton Street, Elm Place between Livingston Street and Fulton Street, and Willoughby Street between Pearl Street and Jay Street., New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "9b332c68956ce5a9040fd7c19fe8a82a89f5182f",
-      "title": "Dreams and Doodles",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Ian Sullivan · Footbridge Mural · Footbridge at West 235th Street & Henry Hudson Parkway, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "9091040739c3aefda2656d500f5638efc8f455ef",
-      "title": "Let Spirits Flow â€“ The Yangtze Dragon",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by SMOE Studio + Artolution · Asphalt Mural · Doyers Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3d28e3f45ffe23fa93087ef529b50261da4321c0",
-      "title": "Tompkinsville Lightway",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by A + A + A and Urechi Ogugo · Lighting Intervention · Victory Boulevard and Bay Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3dc318ae54b73c4b4f3ee4ec0a3cb820b79f76e4",
-      "title": "Pink Clouds",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Haemee Han · Intervention · Hillel Place Plaza on Hillel Place between Flatbush Avenue and Kenilworth Place, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "f2de93b92a7a1f626cc2db48b7eb63dfc0f8ca78",
-      "title": "DUMBO Projection Project Vol. 7",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Students from the NYU Interactive Telecommunications Program · Projection · Manhattan Bridge Anchorage at Pearl Street and Water Street, Manhattan Bridge Anchorage at Adams Street, Brooklyn-Queens Expressway wall, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "cb6fd5e5c25cc7efd672fc7cd82abab22652550a",
-      "title": "Hurley Whirly",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by David Barthold · Sculpture · Fourth Avenue at Second Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "466fbc4498d51da2b4b28306317718f9d92df16a",
-      "title": "The Plastic Sea",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Frahydel Falczuk · Car Free Earth Day · Flatiron Plaza North on Broadway between 23rd Street and 24th Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
     },
     {
       "id": "9f5bdfdb71228a33b7fdf20c1f66fcdf542371d9",
@@ -4004,6 +2890,36 @@
       "image": null
     },
     {
+      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
+      "title": "Taking Note",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "6bcb40c12013bf913016d4fc515f31b112ef0729",
+      "title": "Illumination Project - Robert W. Healy Public Safety Facility",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Wodiczko · LED light display · East Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "14d2304ece63c74bdfae66b29c9e5af09dd24a17",
       "title": "Drawn Water",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -4109,21 +3025,6 @@
       "image": null
     },
     {
-      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
-      "title": "Taking Note",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "cd86b579e0755a58fa83fb1f064356f42b047713",
       "title": "Quake",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -4158,21 +3059,6 @@
       "title": "Alley Cats",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
       "summary": "by McKie · Bench · Wellington-Harrington, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3d47729fc0658754fb11ab682b688298f6e58c5a",
-      "title": "Children's Collaborative Mural",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Gregory; Wye · Wall-mounted mosaic · The Port, Cambridge",
       "source": "Cambridge Public Art",
       "published": "2000-01-01T00:00:00+00:00",
       "deadline": null,
