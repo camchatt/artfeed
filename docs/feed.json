@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-13T22:30:14.789554+00:00",
-  "count": 236,
+  "updated": "2026-12-15T03:04:21.277768+00:00",
+  "count": 235,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.697040+00:00",
+      "published": "2026-12-15T03:04:02.743674+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,7 +27,7 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.696670+00:00",
+      "published": "2026-12-15T03:04:02.743192+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -44,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/364098",
       "summary": "National Endowment for the Humanities | opportunity 20261209-GE-GI-BP-BR-GGX",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.696302+00:00",
+      "published": "2026-12-15T03:04:02.742695+00:00",
       "deadline": "2026-12-16",
       "tags": [
         "grant"
@@ -61,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/361480",
       "summary": "National Endowment for the Humanities | opportunity 20260511-PCS",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.695937+00:00",
+      "published": "2026-12-15T03:04:02.742238+00:00",
       "deadline": "2026-12-15",
       "tags": [
         "grant"
@@ -78,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.695264+00:00",
+      "published": "2026-12-15T03:04:02.741360+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -95,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.694781+00:00",
+      "published": "2026-12-15T03:04:02.740736+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -112,8 +112,25 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:54.071120+00:00",
+      "published": "2026-12-15T03:04:02.063200+00:00",
       "deadline": null,
+      "tags": [
+        "grant"
+      ],
+      "region": null,
+      "opportunity_type": "grant_or_funding",
+      "kind": "opportunity",
+      "description": "Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Your session will expire in 3 minutes. To continue working, click on the \"OK\" button below. Note: This is being done to protect your privacy. Unsaved changes will be lost. Ok Open default modal",
+      "location_mode": "not_specified"
+    },
+    {
+      "id": "c1ffc0e3017079dbc8afa99f11e8efc8ddfac021",
+      "title": "Cultural Property Agreement Implementation Grants",
+      "link": "https://www.grants.gov/search-results-detail/364393",
+      "summary": "Bureau Of Educational and Cultural Affairs | opportunity CPAIG2027",
+      "source": "Grants.gov",
+      "published": "2026-12-15T03:04:01.417015+00:00",
+      "deadline": "2027-02-25",
       "tags": [
         "grant"
       ],
@@ -129,7 +146,7 @@
       "link": "https://www.grants.gov/search-results-detail/364363",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01GAP1",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:53.468159+00:00",
+      "published": "2026-12-15T03:04:01.416030+00:00",
       "deadline": "2027-02-11",
       "tags": [
         "grant"
@@ -146,7 +163,7 @@
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:53.467708+00:00",
+      "published": "2026-12-15T03:04:01.415453+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -163,7 +180,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:53.467038+00:00",
+      "published": "2026-12-15T03:04:01.414617+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -180,7 +197,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.886264+00:00",
+      "published": "2026-12-15T03:04:00.747545+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -197,7 +214,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.885800+00:00",
+      "published": "2026-12-15T03:04:00.746950+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -214,7 +231,7 @@
       "link": "https://www.grants.gov/search-results-detail/364365",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHLABS",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.885104+00:00",
+      "published": "2026-12-15T03:04:00.746085+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -234,7 +251,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.884149+00:00",
+      "published": "2026-12-15T03:04:00.744879+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -251,7 +268,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.883591+00:00",
+      "published": "2026-12-15T03:04:00.744196+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -268,7 +285,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.883122+00:00",
+      "published": "2026-12-15T03:04:00.743618+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -280,32 +297,12 @@
       "location_mode": "not_specified"
     },
     {
-      "id": "a27fcf1dd218a1e5625fb386bccfecd14918a2b8",
-      "title": "US-Greece & US-UK Artist Exchange, FY 2027",
-      "link": "https://www.grants.gov/search-results-detail/364253",
-      "summary": "National Endowment for the Arts | opportunity NEAPS2604",
-      "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.882781+00:00",
-      "deadline": "2026-12-14",
-      "tags": [
-        "grant"
-      ],
-      "region": "International",
-      "opportunity_type": "grant_or_funding",
-      "kind": "opportunity",
-      "description": "Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Your session will expire in 3 minutes. To continue working, click on the \"OK\" button below. Note: This is being done to protect your privacy. Unsaved changes will be lost. Ok Open default modal",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
       "id": "eaab371e1a759512a4d43eabe38feea9e0c2fbe8",
       "title": "NEA Research Grants in the Arts, FY 2028",
       "link": "https://www.grants.gov/search-results-detail/364364",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHGRANTS",
       "source": "Grants.gov",
-      "published": "2026-12-13T22:29:52.882299+00:00",
+      "published": "2026-12-15T03:04:00.742610+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -317,6 +314,66 @@
       "location_mode": "not_specified",
       "project_types": [
         "Research / Prototype"
+      ]
+    },
+    {
+      "id": "59baad8c05a5c4454ec9066749c96dac57467283",
+      "title": "Color: Photography Now",
+      "link": "https://artdeadline.com/ops/bb-color/",
+      "summary": "International Deadline: January 13, 2027 – Black Box Gallery is excited to announce a color photography juried group photo show. How do photographers use color to think about, compose, stylize, captivate and present contemporary photography? Multiple venues. awards, catalog…",
+      "source": "ArtDeadline",
+      "published": "2026-12-14T18:47:38+00:00",
+      "deadline": "2027-01-13",
+      "tags": [
+        "opportunity"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "International Deadline: January 13, 2027 – Black Box Gallery is excited to announce a color photography juried group photo show. How do photographers use color to think about, compose, stylize, captivate and present contemporary photography? Multiple venues. awards, catalog…",
+      "location_mode": "not_specified",
+      "required_roles": [
+        "Photographer / Documentarian"
+      ]
+    },
+    {
+      "id": "a4ad61ef299274dfacdc6d97f3c6f34eb2b6e495",
+      "title": "Beverly Hills Art Show",
+      "link": "https://artdeadline.com/ops/beverly-hills/",
+      "summary": "International Deadline: February 7, 2027 – The City of Beverly Hills welcomes fine artists to apply to the Beverly Hills Art Show. The show attracts an estimated 40,000 patrons during the third weekends of May and October at the historic Beverly Gardens Park along Santa Monica Blvd…",
+      "source": "ArtDeadline",
+      "published": "2026-12-14T08:02:15+00:00",
+      "deadline": "2027-02-07",
+      "tags": [
+        "opportunity"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "International Deadline: February 7, 2027 – The City of Beverly Hills welcomes fine artists to apply to the Beverly Hills Art Show. The show attracts an estimated 40,000 patrons during the third weekends of May and October at the historic Beverly Gardens Park along Santa Monica Blvd…",
+      "location_mode": "not_specified",
+      "required_roles": [
+        "Artist"
+      ]
+    },
+    {
+      "id": "399243ff1fa152e1ade3518c23760a874eb798ec",
+      "title": "Charles W. and Norma C. Carroll Gallery & Birke Art Gallery Artist Proposals",
+      "link": "https://artdeadline.com/ops/marshall-university/",
+      "summary": "International Deadline: Ongoing – Marshall University’s School of Art & Design is home to two galleries: the Charles W. and Norma C. Carroll Gallery and the Birke Art Gallery. We provide opportunities year round...",
+      "source": "ArtDeadline",
+      "published": "2026-12-14T07:55:52+00:00",
+      "deadline": null,
+      "tags": [
+        "opportunity"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "International Deadline: Ongoing – Marshall University’s School of Art & Design is home to two galleries: the Charles W. and Norma C. Carroll Gallery and the Birke Art Gallery. We provide opportunities year round...",
+      "location_mode": "not_specified",
+      "required_roles": [
+        "Artist"
+      ],
+      "materials": [
+        "Neon"
       ]
     },
     {
@@ -363,53 +420,6 @@
       ]
     },
     {
-      "id": "b2768215333a218ba7004e0466874fa845c1d9ef",
-      "title": "Fall $1,800 Innovate Grants for Art + Photo",
-      "link": "https://artdeadline.com/ops/innovate/",
-      "summary": "International Deadline: December 15, 2026 – Innovate Grant supports artists and photographers through quarterly grants. Award amounts of $1,800.00 for each artist and photographer winner, plus interviews and other social and promotional benefits…",
-      "source": "ArtDeadline",
-      "published": "2026-12-09T08:02:53+00:00",
-      "deadline": "2026-12-15",
-      "tags": [
-        "grant",
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: December 15, 2026 – Innovate Grant supports artists and photographers through quarterly grants. Award amounts of $1,800.00 for each artist and photographer winner, plus interviews and other social and promotional benefits…",
-      "opportunity_type": "grant_or_funding",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Photographer / Documentarian",
-        "Artist"
-      ]
-    },
-    {
-      "id": "4183647850aceec838023fd97c81500ecf09dc59",
-      "title": "Ox-Bow Fully Funded Summer Fellowship",
-      "link": "https://artdeadline.com/ops/ox-bow/",
-      "summary": "International Deadline: January 3, 2027 – The Ox-Bow Summer Fellowship is a fully funded, summer-long residency for emerging visual artists, offering studio time, community-building, professional development, stipends, and exhibition opportunities. Eighteen artist selections…",
-      "source": "ArtDeadline",
-      "published": "2026-12-09T08:00:58+00:00",
-      "deadline": "2027-01-03",
-      "tags": [
-        "grant",
-        "opportunity",
-        "residency"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: January 3, 2027 – The Ox-Bow Summer Fellowship is a fully funded, summer-long residency for emerging visual artists, offering studio time, community-building, professional development, stipends, and exhibition opportunities. Eighteen artist selections…",
-      "opportunity_type": "fellowship",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
-      ]
-    },
-    {
       "id": "9446725aa2c6a25e079dd668ae8bb0f531d6e2d7",
       "title": "NYFA Fiscal Sponsorship is Honored to Support These 26 New York State Council on the Arts (NYSCA) Grantees!",
       "link": "https://www.nyfa.org/news/nyfa-fiscal-sponsorship-is-honored-to-support-these-26-new-york-state-council-on-the-arts-nysca-grantees/",
@@ -425,25 +435,6 @@
       "kind": "opportunity",
       "description": "New York Foundation for the Arts (NYFA) is pleased to congratulate the 26 projects and organizations in NYFA Fiscal Sponsorship that received a FY2027 New York State Council on the Arts (NYSCA) grant from the Support for Artists and Support for Organizations programs! Support for Artists and... The post NYFA Fiscal Sponsorship is Honored to Support These 26 New York State Council on the Arts (NYSCA) Grantees! appeared first on Nyfa .",
       "opportunity_type": "grant_or_funding",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "0041f61e13d252fa9676ede206b4f8c7626257ec",
-      "title": "World Illustration Awards 2027",
-      "link": "https://artdeadline.com/ops/aoi/",
-      "summary": "International Deadline: February 17, 2027 – The World Illustration Awards, presented by the AOI in partnership with the Directory of Illustration since 2015, champions, showcases and celebrates great illustration from around the globe offering unrivalled opportunities to artists…",
-      "source": "ArtDeadline",
-      "published": "2026-12-07T08:01:14+00:00",
-      "deadline": "2027-02-17",
-      "tags": [
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: February 17, 2027 – The World Illustration Awards, presented by the AOI in partnership with the Directory of Illustration since 2015, champions, showcases and celebrates great illustration from around the globe offering unrivalled opportunities to artists…",
       "location_mode": "not_specified",
       "required_roles": [
         "Artist"
@@ -470,22 +461,6 @@
       "required_roles": [
         "Artist"
       ]
-    },
-    {
-      "id": "060c184d2d2c2b0913904e3cec9a8c91aafdc2c9",
-      "title": "Strokes of Genius 2027",
-      "link": "https://artdeadline.com/ops/mfa-a/",
-      "summary": "International Deadline: January 6, 2027 – Highly regarded Maryland Federation of Art is excited to resurrect this all-painting competition, ‘Strokes of Genius’. Open to all original 2D work created through any painting media. Top venue, prestigious juror Glen Kessler, cash awards…",
-      "source": "ArtDeadline",
-      "published": "2026-11-11T20:18:54+00:00",
-      "deadline": "2027-01-06",
-      "tags": [
-        "opportunity"
-      ],
-      "region": "South",
-      "kind": "opportunity",
-      "description": "International Deadline: January 6, 2027 – Highly regarded Maryland Federation of Art is excited to resurrect this all-painting competition, ‘Strokes of Genius’. Open to all original 2D work created through any painting media. Top venue, prestigious juror Glen Kessler, cash awards…",
-      "location_mode": "not_specified"
     },
     {
       "id": "db44d606e0106074a7ca7c1782dd36b59e82d77e",
@@ -583,7 +558,7 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . Pioneer Works Hosted Palantir, but Indie Publishers Paid the Price Witnessing the Love Marina Abramović Never Had Pioneer Works Is Closed Until Further Notice MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027. Sponsored “Full Throttle”: Examining the Car in Contemporary Art A new publication from the National Gallery of Australia explores power, identity, consumption, and connection through the automobile.",
+      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . Pioneer Works Hosted Palantir, but Indie Publishers Paid the Price Witnessing the Love Marina Abramović Never Had Pioneer Works Is Closed Until Further Notice MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card Sponsored SUNY Purchase Was Founded to Make Quality Arts Education Possible Graduate students in the MFA in Visual Arts, MA in Art History, and unique joint MFA/MA dual degree programs have access to generous financial support and paid teaching opportunities, state-of-the-art facilities, and New York City. Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027.",
       "opportunity_type": "grant_or_funding",
       "location_mode": "not_specified",
       "required_roles": [
@@ -631,7 +606,7 @@
       ],
       "region": null,
       "kind": "opportunity",
-      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . Pioneer Works Hosted Palantir, but Indie Publishers Paid the Price Witnessing the Love Marina Abramović Never Had Pioneer Works Is Closed Until Further Notice MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027. Sponsored “Full Throttle”: Examining the Car in Contemporary Art A new publication from the National Gallery of Australia explores power, identity, consumption, and connection through the automobile.",
+      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . Pioneer Works Hosted Palantir, but Indie Publishers Paid the Price Witnessing the Love Marina Abramović Never Had Pioneer Works Is Closed Until Further Notice MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card Sponsored SUNY Purchase Was Founded to Make Quality Arts Education Possible Graduate students in the MFA in Visual Arts, MA in Art History, and unique joint MFA/MA dual degree programs have access to generous financial support and paid teaching opportunities, state-of-the-art facilities, and New York City. Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027.",
       "opportunity_type": "fellowship",
       "location_mode": "not_specified",
       "project_types": [
@@ -698,7 +673,7 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . Pioneer Works Hosted Palantir, but Indie Publishers Paid the Price Witnessing the Love Marina Abramović Never Had Pioneer Works Is Closed Until Further Notice MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027. Sponsored “Full Throttle”: Examining the Car in Contemporary Art A new publication from the National Gallery of Australia explores power, identity, consumption, and connection through the automobile.",
+      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . Pioneer Works Hosted Palantir, but Indie Publishers Paid the Price Witnessing the Love Marina Abramović Never Had Pioneer Works Is Closed Until Further Notice MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” We Turned Dustin Yellin’s Dumpster Fire Interview Into a Bingo Card Sponsored SUNY Purchase Was Founded to Make Quality Arts Education Possible Graduate students in the MFA in Visual Arts, MA in Art History, and unique joint MFA/MA dual degree programs have access to generous financial support and paid teaching opportunities, state-of-the-art facilities, and New York City. Sponsored Michigan State University’s Fully Funded, Three-year, MFA in Studio Art and Design Program Accepting Applications Every admitted student receives a full tuition waiver and a stipend. Apply by January 5, 2027.",
       "opportunity_type": "fellowship",
       "location_mode": "onsite",
       "required_roles": [
