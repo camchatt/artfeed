@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-16T17:44:22.972599+00:00",
-  "count": 237,
+  "updated": "2026-12-17T00:42:36.064070+00:00",
+  "count": 231,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:06.442594+00:00",
+      "published": "2026-12-17T00:42:18.978280+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,25 +27,8 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:06.442206+00:00",
+      "published": "2026-12-17T00:42:18.977985+00:00",
       "deadline": "2027-01-13",
-      "tags": [
-        "grant"
-      ],
-      "region": null,
-      "opportunity_type": "grant_or_funding",
-      "kind": "opportunity",
-      "description": "Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Your session will expire in 3 minutes. To continue working, click on the \"OK\" button below. Note: This is being done to protect your privacy. Unsaved changes will be lost. Ok Open default modal",
-      "location_mode": "not_specified"
-    },
-    {
-      "id": "78aa286bd268b023f0744c9d1e8cf65112aeb7e2",
-      "title": "Public Humanities Projects",
-      "link": "https://www.grants.gov/search-results-detail/364098",
-      "summary": "National Endowment for the Humanities | opportunity 20261209-GE-GI-BP-BR-GGX",
-      "source": "Grants.gov",
-      "published": "2026-12-16T17:44:06.441798+00:00",
-      "deadline": "2026-12-16",
       "tags": [
         "grant"
       ],
@@ -61,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:06.441086+00:00",
+      "published": "2026-12-17T00:42:18.977174+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -78,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:06.440524+00:00",
+      "published": "2026-12-17T00:42:18.976777+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -95,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:05.829646+00:00",
+      "published": "2026-12-17T00:42:18.154732+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -112,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/364393",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity CPAIG2027",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:05.235739+00:00",
+      "published": "2026-12-17T00:42:17.415723+00:00",
       "deadline": "2027-02-25",
       "tags": [
         "grant"
@@ -129,7 +112,7 @@
       "link": "https://www.grants.gov/search-results-detail/364363",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01GAP1",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:05.235222+00:00",
+      "published": "2026-12-17T00:42:17.415408+00:00",
       "deadline": "2027-02-11",
       "tags": [
         "grant"
@@ -146,7 +129,7 @@
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:05.234724+00:00",
+      "published": "2026-12-17T00:42:17.415043+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -163,7 +146,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:05.234012+00:00",
+      "published": "2026-12-17T00:42:17.414518+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -180,7 +163,7 @@
       "link": "https://www.grants.gov/search-results-detail/364409",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003670",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.584894+00:00",
+      "published": "2026-12-17T00:42:16.667272+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -200,7 +183,7 @@
       "link": "https://www.grants.gov/search-results-detail/364408",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003669",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.584353+00:00",
+      "published": "2026-12-17T00:42:16.666873+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -220,7 +203,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.582531+00:00",
+      "published": "2026-12-17T00:42:16.665538+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -237,7 +220,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.582050+00:00",
+      "published": "2026-12-17T00:42:16.665181+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -254,7 +237,7 @@
       "link": "https://www.grants.gov/search-results-detail/364365",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHLABS",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.581294+00:00",
+      "published": "2026-12-17T00:42:16.664676+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -274,7 +257,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.580277+00:00",
+      "published": "2026-12-17T00:42:16.663917+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -291,7 +274,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.579673+00:00",
+      "published": "2026-12-17T00:42:16.663486+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -308,7 +291,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.579200+00:00",
+      "published": "2026-12-17T00:42:16.663120+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -325,7 +308,7 @@
       "link": "https://www.grants.gov/search-results-detail/364364",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHGRANTS",
       "source": "Grants.gov",
-      "published": "2026-12-16T17:44:04.578729+00:00",
+      "published": "2026-12-17T00:42:16.662802+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -1873,21 +1856,6 @@
       "image": null
     },
     {
-      "id": "68a587f68cb0dea9df125627e8d407434a09eaa6",
-      "title": "Prarie Hyacinth",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Laura Marie Sanchez & T.J. Hine · 1324 W Devon, Chicago · 2021",
-      "source": "Chicago Mural Registry",
-      "published": "2021-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "8d54e493228a5bd07e4c88e4899784d08c98a84d",
       "title": "Heydays",
       "link": "https://mta.info/agency/arts-design/collection/heydays",
@@ -2068,36 +2036,6 @@
       "image": null
     },
     {
-      "id": "79b8bc71d49027a41284261b2eb7ea0006b67aaf",
-      "title": "Grow and Flow",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Molly Z · 1319 W Wilson Ave, Chicago · 2020",
-      "source": "Chicago Mural Registry",
-      "published": "2020-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "e31042f67a1c3fe55f51f4adf9779a828a0a8ee8",
-      "title": "Myrtis Jackson",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Corbin DeShazo · 7498 S Ashland Ave, Chicago · 2020",
-      "source": "Chicago Mural Registry",
-      "published": "2020-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "5a7a1abaf0d126d6fe947bad0ccf967a570ac08d",
       "title": "An Ode to Eleanor (Youth)",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
@@ -2162,21 +2100,6 @@
       "title": "Letter U",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
       "summary": "by Marry Tonnu · 1516 W Cortland St, Chicago · 2019",
-      "source": "Chicago Mural Registry",
-      "published": "2019-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "52785043dc6b2afdc41a1ec026eb2189b3ecb322",
-      "title": "Letter B",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Marry Tonnu · 1690 N Elston Ave, Chicago · 2019",
       "source": "Chicago Mural Registry",
       "published": "2019-01-01T00:00:00+00:00",
       "deadline": null,
@@ -3448,6 +3371,36 @@
       "image": null
     },
     {
+      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
+      "title": "Taking Note",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "6bcb40c12013bf913016d4fc515f31b112ef0729",
+      "title": "Illumination Project - Robert W. Healy Public Safety Facility",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Wodiczko · LED light display · East Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "14d2304ece63c74bdfae66b29c9e5af09dd24a17",
       "title": "Drawn Water",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -3553,21 +3506,6 @@
       "image": null
     },
     {
-      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
-      "title": "Taking Note",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "cd86b579e0755a58fa83fb1f064356f42b047713",
       "title": "Quake",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -3602,21 +3540,6 @@
       "title": "Alley Cats",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
       "summary": "by McKie · Bench · Wellington-Harrington, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3d47729fc0658754fb11ab682b688298f6e58c5a",
-      "title": "Children's Collaborative Mural",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Gregory; Wye · Wall-mounted mosaic · The Port, Cambridge",
       "source": "Cambridge Public Art",
       "published": "2000-01-01T00:00:00+00:00",
       "deadline": null,
@@ -3709,21 +3632,6 @@
       "summary": "by Artists Dzine and Olivia Gude · 2950 W Washington Blvd, Chicago · 1993",
       "source": "Chicago Mural Registry",
       "published": "1993-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "011c22af42d6b8ebd65b2d02b27462f44155174e",
-      "title": "Fabric of Our Lives",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Miriam Socoloff and Cynthia Weiss · 3003 W Touhy Ave, Chicago · 1980",
-      "source": "Chicago Mural Registry",
-      "published": "1980-01-01T00:00:00+00:00",
       "deadline": null,
       "tags": [
         "public art"
