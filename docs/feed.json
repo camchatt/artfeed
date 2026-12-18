@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-17T22:38:29.646152+00:00",
-  "count": 237,
+  "updated": "2026-12-18T13:33:28.793490+00:00",
+  "count": 232,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:10.632926+00:00",
+      "published": "2026-12-18T13:33:14.083700+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,7 +27,7 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:10.632540+00:00",
+      "published": "2026-12-18T13:33:14.083406+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -44,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:10.631847+00:00",
+      "published": "2026-12-18T13:33:14.082873+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -61,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:10.631348+00:00",
+      "published": "2026-12-18T13:33:14.082541+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -78,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:09.842723+00:00",
+      "published": "2026-12-18T13:33:13.476571+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -95,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/364393",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity CPAIG2027",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:09.121500+00:00",
+      "published": "2026-12-18T13:33:12.881724+00:00",
       "deadline": "2027-02-25",
       "tags": [
         "grant"
@@ -112,7 +112,7 @@
       "link": "https://www.grants.gov/search-results-detail/364363",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01GAP1",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:09.121075+00:00",
+      "published": "2026-12-18T13:33:12.881380+00:00",
       "deadline": "2027-02-11",
       "tags": [
         "grant"
@@ -129,7 +129,7 @@
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:09.120617+00:00",
+      "published": "2026-12-18T13:33:12.881010+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -146,7 +146,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:09.119942+00:00",
+      "published": "2026-12-18T13:33:12.880520+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -163,7 +163,7 @@
       "link": "https://www.grants.gov/search-results-detail/364409",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003670",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.384877+00:00",
+      "published": "2026-12-18T13:33:12.276431+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -183,7 +183,7 @@
       "link": "https://www.grants.gov/search-results-detail/364408",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003669",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.384357+00:00",
+      "published": "2026-12-18T13:33:12.276020+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -203,7 +203,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.382959+00:00",
+      "published": "2026-12-18T13:33:12.274942+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -220,7 +220,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.382502+00:00",
+      "published": "2026-12-18T13:33:12.274597+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -237,7 +237,7 @@
       "link": "https://www.grants.gov/search-results-detail/364365",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHLABS",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.381806+00:00",
+      "published": "2026-12-18T13:33:12.274084+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -257,7 +257,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.380851+00:00",
+      "published": "2026-12-18T13:33:12.273326+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -274,7 +274,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.380280+00:00",
+      "published": "2026-12-18T13:33:12.272896+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -291,7 +291,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.379837+00:00",
+      "published": "2026-12-18T13:33:12.272546+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -308,7 +308,7 @@
       "link": "https://www.grants.gov/search-results-detail/364364",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHGRANTS",
       "source": "Grants.gov",
-      "published": "2026-12-17T22:38:08.379424+00:00",
+      "published": "2026-12-18T13:33:12.272202+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -320,6 +320,43 @@
       "location_mode": "not_specified",
       "project_types": [
         "Research / Prototype"
+      ]
+    },
+    {
+      "id": "ccad6019d53ad0e03d96cfb3f88d2064f2002777",
+      "title": "Provincetown Dune Shack Residencies",
+      "link": "https://artdeadline.com/ops/dune-shack/",
+      "summary": "International Deadline: January 15, 2027 - The Provincetown Community Compact invites you to apply for a funded residency, an unparalleled opportunity to unplug and open yourself to the possible. The tip of Cape Cod is a geological treasure, rolling sand dunes, pine forests and a dramatic...",
+      "source": "ArtDeadline",
+      "published": "2026-12-18T08:00:49+00:00",
+      "deadline": "2027-01-15",
+      "tags": [
+        "opportunity",
+        "residency"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "International Deadline: January 15, 2027 - The Provincetown Community Compact invites you to apply for a funded residency, an unparalleled opportunity to unplug and open yourself to the possible. The tip of Cape Cod is a geological treasure, rolling sand dunes, pine forests and a dramatic...",
+      "opportunity_type": "residency",
+      "location_mode": "not_specified"
+    },
+    {
+      "id": "0e946257a5b2fc7c743ba4e7e3553e4052721eb1",
+      "title": "Smithsonian Magazine Proposals",
+      "link": "https://artdeadline.com/ops/smithsonian-magazine/",
+      "summary": "International Deadline: Ongoing – Smithsonian magazine accepts unsolicited proposals from established freelance writers for features and some departments. Smithsonian magazine places a lens on the world…",
+      "source": "ArtDeadline",
+      "published": "2026-12-18T07:58:14+00:00",
+      "deadline": null,
+      "tags": [
+        "opportunity"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "International Deadline: Ongoing – Smithsonian magazine accepts unsolicited proposals from established freelance writers for features and some departments. Smithsonian magazine places a lens on the world…",
+      "location_mode": "not_specified",
+      "materials": [
+        "Neon"
       ]
     },
     {
@@ -475,53 +512,6 @@
       ]
     },
     {
-      "id": "2ccd015df2105fa9aca75eca50fde8d17d3a1b32",
-      "title": "ArtDeadline.Com Artist Online Submission Management",
-      "link": "https://artdeadline.com/ops/online/",
-      "summary": "International Deadline: Ongoing - Designed for Art Galleries and Organizations. Use our optional add-on platform to handle the entire lifecycle of artists submissions, contests or competitions, i.e., entry collections, payments, judging, voting, rounds, and more. Lowest cost, no contracts...",
-      "source": "ArtDeadline",
-      "published": "2026-12-15T17:38:24+00:00",
-      "deadline": null,
-      "tags": [
-        "opportunity"
-      ],
-      "region": "Remote",
-      "kind": "opportunity",
-      "description": "International Deadline: Ongoing - Designed for Art Galleries and Organizations. Use our optional add-on platform to handle the entire lifecycle of artists submissions, contests or competitions, i.e., entry collections, payments, judging, voting, rounds, and more. Lowest cost, no contracts...",
-      "location_mode": "remote",
-      "required_roles": [
-        "Artist"
-      ],
-      "materials": [
-        "Neon"
-      ]
-    },
-    {
-      "id": "9506ca7a482543af35acb92b97c91ea0ce99d3a9",
-      "title": "CICA International Exhibition: Text-ure",
-      "link": "https://artdeadline.com/ops/cica-museum/",
-      "summary": "International Deadline: January 7, 2027 – CICA Museum invites artists to participate in the International Exhibition, Open to photography, 2D digital art, video art, drawings, paintings, prints, sculptures, and installation art dealing with subjects on text, context, texture, and tactility…",
-      "source": "ArtDeadline",
-      "published": "2026-12-15T08:01:08+00:00",
-      "deadline": "2027-01-07",
-      "tags": [
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: January 7, 2027 – CICA Museum invites artists to participate in the International Exhibition, Open to photography, 2D digital art, video art, drawings, paintings, prints, sculptures, and installation art dealing with subjects on text, context, texture, and tactility…",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Installation",
-        "Exhibition",
-        "Sculpture"
-      ]
-    },
-    {
       "id": "9446725aa2c6a25e079dd668ae8bb0f531d6e2d7",
       "title": "NYFA Fiscal Sponsorship is Honored to Support These 26 New York State Council on the Arts (NYSCA) Grantees!",
       "link": "https://www.nyfa.org/news/nyfa-fiscal-sponsorship-is-honored-to-support-these-26-new-york-state-council-on-the-arts-nysca-grantees/",
@@ -640,7 +630,7 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . The 20 Most Powerless People in the Art World: 2026 Edition The Best Art Shows Around the World in 2026 Witnessing the Love Marina Abramović Never Had The 25 Best Art Books of 2026 The Memes That Got Us Through 2026 Sponsored Black Mountain College Closed. The Experiment Continues. A $5 million Windgate Foundation endowment and a permanent home secure a new chapter for Black Mountain College Museum + Arts Center. Sponsored Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida The MFA in Studio Art at USF offers a vibrant and critically-engaged community, full tuition waiver, competitive stipends, and access to professional development funding.",
+      "description": "ArtFields 9 October 2026 Share \"Staring Into the Eyes of the New Ophanim\" (detail) by Kate Burke on display during the 2026 ArtFields Festival Share A small town in South Carolina may not be the first place you think of when it comes to the Southʼs art scene, but each spring Lake City proves otherwise. For three weeks, storefronts, restaurants, and galleries become a town-wide exhibition during the ArtFields Festival, which returns April 15 – May 1, 2027 . \"Dissonance\" (detail), porcelain, by Risa Hricovsky won a 2025 Merit Award Now celebrating its 15th year, ArtFields invites emerging and established artists from across the Southeast to apply . From now through November 1, 2026, artists working in any medium and living in Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, or West Virginia can submit one 2D or 3D work to the festivalʼs signature juried competition. Around 400 works are selected for exhibition, competing for more than $100,000 in cash prizes, including a $50,000 Grand Prize. The entry fee is $25. For the first time, ArtFields is also accepting public art proposals during the same window. Artists with an idea for an outdoor, large-scale, site-specific installation —the kind of project that needs more room than a gallery wall— can propose it for the streets and spaces of Lake City by the same November 1 deadline. There is no fee to apply. \"Holm, Home, Homme\" (detail) by Nathan Grimes Since 2013, ArtFields has grown from a bold idea to elevate artists living and working in the South into a year-round arts organization, awarding more than $1 million in prize money along the way. The festival also features a live portrait contest, plein air painting, and more, with details available on the ArtFields website . For more information and to apply, visit artfieldssc.org . \"The Gallerist\" Is a Parody of Itself The 20 Most Powerless People in the Art World: 2026 Edition The Best Art Shows Around the World in 2026 Artists Protest MoMA’s OpenAI Party With Guerrilla Projection on Museum Facade The 25 Best Art Books of 2026 Sponsored Black Mountain College Closed. The Experiment Continues. A $5 million Windgate Foundation endowment and a permanent home secure a new chapter for Black Mountain College Museum + Arts Center. Sponsored Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida The MFA in Studio Art at USF offers a vibrant and critically-engaged community, full tuition waiver, competitive stipends, and access to professional development funding.",
       "opportunity_type": "grant_or_funding",
       "location_mode": "not_specified",
       "required_roles": [
@@ -688,9 +678,12 @@
       ],
       "region": null,
       "kind": "opportunity",
-      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . The 20 Most Powerless People in the Art World: 2026 Edition The Best Art Shows Around the World in 2026 Witnessing the Love Marina Abramović Never Had The 25 Best Art Books of 2026 The Memes That Got Us Through 2026 Sponsored Black Mountain College Closed. The Experiment Continues. A $5 million Windgate Foundation endowment and a permanent home secure a new chapter for Black Mountain College Museum + Arts Center. Sponsored Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida The MFA in Studio Art at USF offers a vibrant and critically-engaged community, full tuition waiver, competitive stipends, and access to professional development funding.",
+      "description": "Smithsonian American Art Museum 8 September 2026 Share (Credit: Photo by Norwood Photography) Share The Smithsonian American Art Museum (SAAM) and its Renwick Gallery invite applications to its premier fellowship program , the oldest and largest in American art. Scholars from any discipline whose research engages the art, craft, and visual culture of the United States are encouraged to apply, as are those who foreground new perspectives, materials, and methodologies. Fellowships are residential and support full-time research in the Smithsonian collections. SAAM is devoted to advancing excellence in art history and encourages candidates from all backgrounds to apply. Resources Each fellow is provided a carrel in SAAM’s Research and Scholars Center. There, they have access to the museum’s collection of over 47,600 works, specialized study collections and databases, the Smithsonian’s Archives of American Art, and an 180,000-volume branch library specializing in American art. The Research and Scholars Center is a short walk from other Smithsonian museums and libraries, the Library of Congress, the National Archives, and the National Gallery of Art. Regular workshops, seminars, and lectures provide a forum for lively scholarly exchange and professional advancement. Fellowships Available Candidates may apply to one or more of the following three opportunities: SIFP Fellowships at SAAM : SAAM hosts fellows through the Smithsonian Institution Fellowship Program (SIFP) and awards a number of named fellowships to predoctoral, postdoctoral, and senior candidates from this general pool. Deadline: October 15, 2026 The Betsy James Wyeth Fellowship in Native American Art : This joint fellowship at SAAM and the National Museum of the American Indian is awarded for a twelve-month term at the predoctoral level or a nine-month term at the postdoctoral or senior level. Deadline: October 15, 2026 The Audrey Flack Short-Term Fellowship : One fellowship is awarded annually at the predoctoral, postdoctoral, or senior level for a one-month term. Deadline: February 1, 2027 For more information, visit americanart.si.edu/fellowships or email saamfellowships@si.edu . \"The Gallerist\" Is a Parody of Itself The 20 Most Powerless People in the Art World: 2026 Edition The Best Art Shows Around the World in 2026 Artists Protest MoMA’s OpenAI Party With Guerrilla Projection on Museum Facade The 25 Best Art Books of 2026 Sponsored Black Mountain College Closed. The Experiment Continues. A $5 million Windgate Foundation endowment and a permanent home secure a new chapter for Black Mountain College Museum + Arts Center. Sponsored Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida The MFA in Studio Art at USF offers a vibrant and critically-engaged community, full tuition waiver, competitive stipends, and access to professional development funding.",
       "opportunity_type": "fellowship",
       "location_mode": "not_specified",
+      "required_roles": [
+        "Artist"
+      ],
       "project_types": [
         "Research / Prototype"
       ],
@@ -734,7 +727,7 @@
       ],
       "region": "South",
       "kind": "opportunity",
-      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . The 20 Most Powerless People in the Art World: 2026 Edition The Best Art Shows Around the World in 2026 Witnessing the Love Marina Abramović Never Had The 25 Best Art Books of 2026 The Memes That Got Us Through 2026 Sponsored Black Mountain College Closed. The Experiment Continues. A $5 million Windgate Foundation endowment and a permanent home secure a new chapter for Black Mountain College Museum + Arts Center. Sponsored Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida The MFA in Studio Art at USF offers a vibrant and critically-engaged community, full tuition waiver, competitive stipends, and access to professional development funding.",
+      "description": "Harry Ransom Center 21 August 2026 Share John Bingley Garland, Durenstein! (1854), Evelyn Waugh Collection, Harry Ransom Center, the University of Texas at Austin. Share The Harry Ransom Center at the University of Texas at Austin invites applications for its 2027–2028 research fellowship program . Up to 50 fellowships will be awarded to support projects that require substantial on-site use of the center’s internationally renowned collections in the humanities. Fellowships are open to graduate students, current and former academic faculty at any career stage, and independent researchers — including journalists and artists — whose work engages deeply with archival materials. Residency lengths range from one week to two months, with stipends provided to support travel and research. The center’s collections span literature, photography, film, art, and cultural history, offering rich opportunities for interdisciplinary exploration. Recent acquisitions that are now accessible to researchers include the Lorne Michaels Collection , Ethel Waters Papers , and Irwin Winkler Papers . Research conducted by humanities scholars contributes to a dynamic body of knowledge that reshapes our understanding of what is preserved and valued in our communities. Applicants are encouraged to review the individual residency types and qualifications outlined in the application instructions. The deadline to apply is 5:00 pm, CST on November 6, 2026. About the Center The Harry Ransom Center is a humanities research library and museum that supports discovery, creativity, and scholarship. Its collections include nearly 45 million literary manuscripts, one million rare books, five million photographs, and more than 100,000 works of art. To learn more, visit ransom.center/fellowships . \"The Gallerist\" Is a Parody of Itself The 20 Most Powerless People in the Art World: 2026 Edition The Best Art Shows Around the World in 2026 Artists Protest MoMA’s OpenAI Party With Guerrilla Projection on Museum Facade The 25 Best Art Books of 2026 Sponsored Black Mountain College Closed. The Experiment Continues. A $5 million Windgate Foundation endowment and a permanent home secure a new chapter for Black Mountain College Museum + Arts Center. Sponsored Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida The MFA in Studio Art at USF offers a vibrant and critically-engaged community, full tuition waiver, competitive stipends, and access to professional development funding.",
       "opportunity_type": "fellowship",
       "location_mode": "onsite",
       "required_roles": [
@@ -1870,21 +1863,6 @@
       "image": null
     },
     {
-      "id": "68a587f68cb0dea9df125627e8d407434a09eaa6",
-      "title": "Prarie Hyacinth",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Laura Marie Sanchez & T.J. Hine · 1324 W Devon, Chicago · 2021",
-      "source": "Chicago Mural Registry",
-      "published": "2021-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "8d54e493228a5bd07e4c88e4899784d08c98a84d",
       "title": "Heydays",
       "link": "https://mta.info/agency/arts-design/collection/heydays",
@@ -2065,36 +2043,6 @@
       "image": null
     },
     {
-      "id": "79b8bc71d49027a41284261b2eb7ea0006b67aaf",
-      "title": "Grow and Flow",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Molly Z · 1319 W Wilson Ave, Chicago · 2020",
-      "source": "Chicago Mural Registry",
-      "published": "2020-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "e31042f67a1c3fe55f51f4adf9779a828a0a8ee8",
-      "title": "Myrtis Jackson",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Corbin DeShazo · 7498 S Ashland Ave, Chicago · 2020",
-      "source": "Chicago Mural Registry",
-      "published": "2020-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "5a7a1abaf0d126d6fe947bad0ccf967a570ac08d",
       "title": "An Ode to Eleanor (Youth)",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
@@ -2159,21 +2107,6 @@
       "title": "Letter U",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
       "summary": "by Marry Tonnu · 1516 W Cortland St, Chicago · 2019",
-      "source": "Chicago Mural Registry",
-      "published": "2019-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "52785043dc6b2afdc41a1ec026eb2189b3ecb322",
-      "title": "Letter B",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Marry Tonnu · 1690 N Elston Ave, Chicago · 2019",
       "source": "Chicago Mural Registry",
       "published": "2019-01-01T00:00:00+00:00",
       "deadline": null,
@@ -3445,6 +3378,36 @@
       "image": null
     },
     {
+      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
+      "title": "Taking Note",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "6bcb40c12013bf913016d4fc515f31b112ef0729",
+      "title": "Illumination Project - Robert W. Healy Public Safety Facility",
+      "link": "https://data.cambridgema.gov/d/taa9-avfg",
+      "summary": "by Wodiczko · LED light display · East Cambridge, Cambridge",
+      "source": "Cambridge Public Art",
+      "published": "2000-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": null,
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "14d2304ece63c74bdfae66b29c9e5af09dd24a17",
       "title": "Drawn Water",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -3550,21 +3513,6 @@
       "image": null
     },
     {
-      "id": "9bfeb911bf990388a40cfb3b38f0769f373c07e2",
-      "title": "Taking Note",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Ziegler · Sculptural sun · Mid-Cambridge, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "cd86b579e0755a58fa83fb1f064356f42b047713",
       "title": "Quake",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
@@ -3599,21 +3547,6 @@
       "title": "Alley Cats",
       "link": "https://data.cambridgema.gov/d/taa9-avfg",
       "summary": "by McKie · Bench · Wellington-Harrington, Cambridge",
-      "source": "Cambridge Public Art",
-      "published": "2000-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": null,
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3d47729fc0658754fb11ab682b688298f6e58c5a",
-      "title": "Children's Collaborative Mural",
-      "link": "https://data.cambridgema.gov/d/taa9-avfg",
-      "summary": "by Gregory; Wye · Wall-mounted mosaic · The Port, Cambridge",
       "source": "Cambridge Public Art",
       "published": "2000-01-01T00:00:00+00:00",
       "deadline": null,
@@ -3706,21 +3639,6 @@
       "summary": "by Artists Dzine and Olivia Gude · 2950 W Washington Blvd, Chicago · 1993",
       "source": "Chicago Mural Registry",
       "published": "1993-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "011c22af42d6b8ebd65b2d02b27462f44155174e",
-      "title": "Fabric of Our Lives",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Miriam Socoloff and Cynthia Weiss · 3003 W Touhy Ave, Chicago · 1980",
-      "source": "Chicago Mural Registry",
-      "published": "1980-01-01T00:00:00+00:00",
       "deadline": null,
       "tags": [
         "public art"
