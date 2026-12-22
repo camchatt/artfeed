@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-21T16:30:55.891561+00:00",
-  "count": 231,
+  "updated": "2026-12-22T01:10:14.362230+00:00",
+  "count": 237,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:21.828852+00:00",
+      "published": "2026-12-22T01:09:57.785459+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,7 +27,7 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:21.828528+00:00",
+      "published": "2026-12-22T01:09:57.785147+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -44,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:21.827985+00:00",
+      "published": "2026-12-22T01:09:57.784572+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -61,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:21.827583+00:00",
+      "published": "2026-12-22T01:09:57.784157+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -78,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:21.081519+00:00",
+      "published": "2026-12-22T01:09:56.984635+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -95,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/364393",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity CPAIG2027",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:20.373203+00:00",
+      "published": "2026-12-22T01:09:56.239295+00:00",
       "deadline": "2027-02-25",
       "tags": [
         "grant"
@@ -112,7 +112,7 @@
       "link": "https://www.grants.gov/search-results-detail/364363",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01GAP1",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:20.372872+00:00",
+      "published": "2026-12-22T01:09:56.238968+00:00",
       "deadline": "2027-02-11",
       "tags": [
         "grant"
@@ -129,8 +129,25 @@
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:20.372481+00:00",
+      "published": "2026-12-22T01:09:56.238571+00:00",
       "deadline": null,
+      "tags": [
+        "grant"
+      ],
+      "region": null,
+      "opportunity_type": "grant_or_funding",
+      "kind": "opportunity",
+      "description": "Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Your session will expire in 3 minutes. To continue working, click on the \"OK\" button below. Note: This is being done to protect your privacy. Unsaved changes will be lost. Ok Open default modal",
+      "location_mode": "not_specified"
+    },
+    {
+      "id": "d6f27a6041a27ed5f0a8a26a5636618bd1db3a47",
+      "title": "U.S. Ambassadors Fund for Cultural Preservation 2027",
+      "link": "https://www.grants.gov/search-results-detail/364394",
+      "summary": "Bureau Of Educational and Cultural Affairs | opportunity USAFCP2027",
+      "source": "Grants.gov",
+      "published": "2026-12-22T01:09:56.238155+00:00",
+      "deadline": "2027-06-30",
       "tags": [
         "grant"
       ],
@@ -146,7 +163,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:20.371916+00:00",
+      "published": "2026-12-22T01:09:56.237601+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -163,7 +180,7 @@
       "link": "https://www.grants.gov/search-results-detail/364409",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003670",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.691782+00:00",
+      "published": "2026-12-22T01:09:55.504712+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -183,7 +200,7 @@
       "link": "https://www.grants.gov/search-results-detail/364408",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003669",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.691351+00:00",
+      "published": "2026-12-22T01:09:55.504281+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -203,7 +220,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.690204+00:00",
+      "published": "2026-12-22T01:09:55.502785+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -220,7 +237,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.689839+00:00",
+      "published": "2026-12-22T01:09:55.502388+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -237,7 +254,7 @@
       "link": "https://www.grants.gov/search-results-detail/364365",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHLABS",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.689248+00:00",
+      "published": "2026-12-22T01:09:55.501843+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -257,7 +274,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.688456+00:00",
+      "published": "2026-12-22T01:09:55.501034+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -274,7 +291,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.688003+00:00",
+      "published": "2026-12-22T01:09:55.500554+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -291,7 +308,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.687636+00:00",
+      "published": "2026-12-22T01:09:55.500193+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -308,7 +325,7 @@
       "link": "https://www.grants.gov/search-results-detail/364364",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHGRANTS",
       "source": "Grants.gov",
-      "published": "2026-12-21T16:30:19.687289+00:00",
+      "published": "2026-12-22T01:09:55.499854+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -323,10 +340,54 @@
       ]
     },
     {
+      "id": "bbe45ffdec7f27c9005c2595310dac6fff6a1f46",
+      "title": "Reverie: Memory and the Imagination",
+      "link": "https://artdeadline.com/ops/orange-art/",
+      "summary": "International Deadline: January 10, 2027 - Orange Art Foundation invites artists worldwide, at every stage of their careers, to submit work for Reverie. Twenty artists will be selected for the curated online exhibition. All submissions will also be considered for future shows and book projects...",
+      "source": "ArtDeadline",
+      "published": "2026-12-21T17:59:40+00:00",
+      "deadline": "2027-01-10",
+      "tags": [
+        "opportunity"
+      ],
+      "region": "Remote",
+      "kind": "opportunity",
+      "description": "International Deadline: January 10, 2027 - Orange Art Foundation invites artists worldwide, at every stage of their careers, to submit work for Reverie. Twenty artists will be selected for the curated online exhibition. All submissions will also be considered for future shows and book projects...",
+      "opportunity_type": "exhibition_opportunity",
+      "location_mode": "remote",
+      "required_roles": [
+        "Artist"
+      ],
+      "project_types": [
+        "Exhibition"
+      ]
+    },
+    {
+      "id": "c6a70bcfa5f4169d082bb27916451596bf067f26",
+      "title": "Hoʻākea Source Regranting Program",
+      "link": "https://artdeadline.com/ops/puuhonua/",
+      "summary": "U.S. Regional Deadline: January 17, 2027 – Hoʻākea Source, a regional regranting program partner of the Andy Warhol Foundation for the Visual Arts, will award grants from $5,000 to $10,000, to projects by visual artists, cultural and collaboratives living and working across the Hawaiian Islands…",
+      "source": "ArtDeadline",
+      "published": "2026-12-21T17:13:48+00:00",
+      "deadline": "2027-01-17",
+      "tags": [
+        "grant",
+        "opportunity"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "U.S. Regional Deadline: January 17, 2027 – Hoʻākea Source, a regional regranting program partner of the Andy Warhol Foundation for the Visual Arts, will award grants from $5,000 to $10,000, to projects by visual artists, cultural and collaboratives living and working across the Hawaiian Islands…",
+      "opportunity_type": "grant_or_funding",
+      "location_mode": "not_specified",
+      "required_roles": [
+        "Artist"
+      ]
+    },
+    {
       "id": "e965b4f42a604629f9dee28913c32e8bfabb81b1",
       "title": "LCAR A-I-R Program",
       "link": "https://artdeadline.com/ops/lcar/",
-      "summary": "U.S. National Deadline: Ongoing – The Henry Luce III Center for the Arts and Religion (LCAR) Artist-In-Residence (A-I-R) Program seeks to integrate the arts into theological education, and consequently into the life of the church. The particular structure of our A-I-R program as well as the diversity...",
+      "summary": "U.S. National Deadline: Ongoing – The Henry Luce III Center for the Arts and Religion (LCAR) Artist-In-Residence (A-I-R) Program seeks to integrate the arts into theological education, and consequently into the life of the church. The particular structure of our A-I-R program as well as...",
       "source": "ArtDeadline",
       "published": "2026-12-21T08:09:30+00:00",
       "deadline": null,
@@ -335,7 +396,7 @@
       ],
       "region": null,
       "kind": "opportunity",
-      "description": "U.S. National Deadline: Ongoing – The Henry Luce III Center for the Arts and Religion (LCAR) Artist-In-Residence (A-I-R) Program seeks to integrate the arts into theological education, and consequently into the life of the church. The particular structure of our A-I-R program as well as the diversity...",
+      "description": "U.S. National Deadline: Ongoing – The Henry Luce III Center for the Arts and Religion (LCAR) Artist-In-Residence (A-I-R) Program seeks to integrate the arts into theological education, and consequently into the life of the church. The particular structure of our A-I-R program as well as...",
       "location_mode": "not_specified",
       "required_roles": [
         "Artist"
@@ -470,53 +531,6 @@
       ]
     },
     {
-      "id": "d03e8ab6e1c2ff87d7d5633277416775f8d62bd9",
-      "title": "MVA Gallery Exhibition: Chasing Light & Shadow",
-      "link": "https://artdeadline.com/ops/modern-visual-arts/",
-      "summary": "U.S. National Deadline: December 30, 2026 – MVA Gallery announces and open call for the upcoming exhibition, \"Chasing Light and Shadow\". Realistic or imaginary, physical or emotional -- this is a challenging artistic and personal journey. Chase your creative vision and share your art with us...",
-      "source": "ArtDeadline",
-      "published": "2026-12-17T06:57:24+00:00",
-      "deadline": "2026-12-30",
-      "tags": [
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "U.S. National Deadline: December 30, 2026 – MVA Gallery announces and open call for the upcoming exhibition, \"Chasing Light and Shadow\". Realistic or imaginary, physical or emotional -- this is a challenging artistic and personal journey. Chase your creative vision and share your art with us...",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
-      ]
-    },
-    {
-      "id": "478ed21d9fc817fbfe215bdc687f46615620d7ef",
-      "title": "Crosscurrents: Juried Exhibition at Westbeth Gallery, New York",
-      "link": "https://artdeadline.com/ops/art-spiel/",
-      "summary": "U.S. National Deadline: February 8, 2027 – Open call for artists working anywhere in the USA to submit work for “Crosscurrents,” a juried fundraising group exhibition at Westbeth Gallery in New York’s West Village, in support of Art Spiel’s online contemporary art and culture platform…",
-      "source": "ArtDeadline",
-      "published": "2026-12-16T08:01:44+00:00",
-      "deadline": "2027-02-08",
-      "tags": [
-        "opportunity",
-        "rfp"
-      ],
-      "region": "Remote",
-      "kind": "opportunity",
-      "description": "U.S. National Deadline: February 8, 2027 – Open call for artists working anywhere in the USA to submit work for “Crosscurrents,” a juried fundraising group exhibition at Westbeth Gallery in New York’s West Village, in support of Art Spiel’s online contemporary art and culture platform…",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "remote",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
-      ]
-    },
-    {
       "id": "9446725aa2c6a25e079dd668ae8bb0f531d6e2d7",
       "title": "NYFA Fiscal Sponsorship is Honored to Support These 26 New York State Council on the Arts (NYSCA) Grantees!",
       "link": "https://www.nyfa.org/news/nyfa-fiscal-sponsorship-is-honored-to-support-these-26-new-york-state-council-on-the-arts-nysca-grantees/",
@@ -560,6 +574,29 @@
       ]
     },
     {
+      "id": "56dc2f6052ca4eccd047fadde0c00c4820781aed",
+      "title": "Paint Annapolis 2027",
+      "link": "https://artdeadline.com/ops/mfa-arts/",
+      "summary": "International Deadline: January 20, 2027 – For 26 years, Paint Annapolis has been a premier outdoor painting event. Open to artists worldwide, apply to be a juried artist to paint our beautiful historic town, exhibit your work in Circle Gallery, and compete for cash awards totaling $15,000...",
+      "source": "ArtDeadline",
+      "published": "2026-11-11T20:19:39+00:00",
+      "deadline": "2027-01-20",
+      "tags": [
+        "opportunity"
+      ],
+      "region": null,
+      "kind": "opportunity",
+      "description": "International Deadline: January 20, 2027 – For 26 years, Paint Annapolis has been a premier outdoor painting event. Open to artists worldwide, apply to be a juried artist to paint our beautiful historic town, exhibit your work in Circle Gallery, and compete for cash awards totaling $15,000...",
+      "opportunity_type": "exhibition_opportunity",
+      "location_mode": "not_specified",
+      "required_roles": [
+        "Artist"
+      ],
+      "project_types": [
+        "Exhibition"
+      ]
+    },
+    {
       "id": "db44d606e0106074a7ca7c1782dd36b59e82d77e",
       "title": "Announcing Playwright and Poet Audley Puglisi as the 2026 Ryan Hudak LGBTQ+ Dramatic Writing Award Recipient",
       "link": "https://www.nyfa.org/news/announcing-playwright-and-poet-audley-puglisi-as-the-2026-ryan-hudak-lgbtq-dramatic-writing-award-recipient/",
@@ -596,28 +633,6 @@
       "opportunity_type": "residency",
       "location_mode": "not_specified",
       "required_roles": [
-        "Artist"
-      ]
-    },
-    {
-      "id": "1902e9c4e3734304968a61f7c901f7cb4f3517aa",
-      "title": "Advice for Finding Opportunities and Building Community from NYFA Coach LuLu Meng",
-      "link": "https://www.nyfa.org/knowledge-base/advice-for-finding-opportunities-and-building-community-from-nyfa-coach-lulu-meng/",
-      "summary": "LuLu Meng is a multidisciplinary artist from Taiwan and the Operations Director at Residency Unlimited (RU). Moving from chemical engineering to theater and costume design, then photography and video, Taiwan-born, New York-based multidisciplinary artist LuLu Meng carries the same two questions: What shapes us? What brings people... The post Advice for Finding Opportunities and Building Community from NYFA Coach LuLu Meng appeared first on Nyfa .",
-      "source": "NYFA",
-      "published": "2026-10-30T15:14:00+00:00",
-      "deadline": null,
-      "tags": [
-        "opportunity",
-        "residency"
-      ],
-      "region": "Northeast",
-      "kind": "opportunity",
-      "description": "LuLu Meng is a multidisciplinary artist from Taiwan and the Operations Director at Residency Unlimited (RU). Moving from chemical engineering to theater and costume design, then photography and video, Taiwan-born, New York-based multidisciplinary artist LuLu Meng carries the same two questions: What shapes us? What brings people... The post Advice for Finding Opportunities and Building Community from NYFA Coach LuLu Meng appeared first on Nyfa .",
-      "opportunity_type": "residency",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Engineer",
         "Artist"
       ]
     },
@@ -1841,6 +1856,21 @@
       "image": null
     },
     {
+      "id": "68a587f68cb0dea9df125627e8d407434a09eaa6",
+      "title": "Prarie Hyacinth",
+      "link": "https://data.cityofchicago.org/d/we8h-apcf",
+      "summary": "by Laura Marie Sanchez & T.J. Hine · 1324 W Devon, Chicago · 2021",
+      "source": "Chicago Mural Registry",
+      "published": "2021-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Midwest",
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "8d54e493228a5bd07e4c88e4899784d08c98a84d",
       "title": "Heydays",
       "link": "https://mta.info/agency/arts-design/collection/heydays",
@@ -2021,6 +2051,36 @@
       "image": null
     },
     {
+      "id": "79b8bc71d49027a41284261b2eb7ea0006b67aaf",
+      "title": "Grow and Flow",
+      "link": "https://data.cityofchicago.org/d/we8h-apcf",
+      "summary": "by Molly Z · 1319 W Wilson Ave, Chicago · 2020",
+      "source": "Chicago Mural Registry",
+      "published": "2020-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Midwest",
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "e31042f67a1c3fe55f51f4adf9779a828a0a8ee8",
+      "title": "Myrtis Jackson",
+      "link": "https://data.cityofchicago.org/d/we8h-apcf",
+      "summary": "by Corbin DeShazo · 7498 S Ashland Ave, Chicago · 2020",
+      "source": "Chicago Mural Registry",
+      "published": "2020-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Midwest",
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "5a7a1abaf0d126d6fe947bad0ccf967a570ac08d",
       "title": "An Ode to Eleanor (Youth)",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
@@ -2085,6 +2145,21 @@
       "title": "Letter U",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
       "summary": "by Marry Tonnu · 1516 W Cortland St, Chicago · 2019",
+      "source": "Chicago Mural Registry",
+      "published": "2019-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Midwest",
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "52785043dc6b2afdc41a1ec026eb2189b3ecb322",
+      "title": "Letter B",
+      "link": "https://data.cityofchicago.org/d/we8h-apcf",
+      "summary": "by Marry Tonnu · 1690 N Elston Ave, Chicago · 2019",
       "source": "Chicago Mural Registry",
       "published": "2019-01-01T00:00:00+00:00",
       "deadline": null,
@@ -3617,6 +3692,21 @@
       "summary": "by Artists Dzine and Olivia Gude · 2950 W Washington Blvd, Chicago · 1993",
       "source": "Chicago Mural Registry",
       "published": "1993-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Midwest",
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "011c22af42d6b8ebd65b2d02b27462f44155174e",
+      "title": "Fabric of Our Lives",
+      "link": "https://data.cityofchicago.org/d/we8h-apcf",
+      "summary": "by Miriam Socoloff and Cynthia Weiss · 3003 W Touhy Ave, Chicago · 1980",
+      "source": "Chicago Mural Registry",
+      "published": "1980-01-01T00:00:00+00:00",
       "deadline": null,
       "tags": [
         "public art"
