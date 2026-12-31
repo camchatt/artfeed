@@ -1,8 +1,8 @@
 {
   "contract_version": "artelier_opportunities_feed_v1",
   "title": "Creative Opportunities",
-  "updated": "2026-12-31T15:01:06.532317+00:00",
-  "count": 234,
+  "updated": "2026-12-31T23:57:59.897743+00:00",
+  "count": 227,
   "items": [
     {
       "id": "a8d6b3cb769fda5cc6fad64bef2261302ce074f5",
@@ -10,7 +10,7 @@
       "link": "https://www.grants.gov/search-results-detail/364195",
       "summary": "National Endowment for the Humanities | opportunity 20270113-CHE",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:43.021159+00:00",
+      "published": "2026-12-31T23:57:41.792129+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -27,7 +27,7 @@
       "link": "https://www.grants.gov/search-results-detail/364030",
       "summary": "National Endowment for the Humanities | opportunity 20270113-PJ",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:43.020832+00:00",
+      "published": "2026-12-31T23:57:41.791644+00:00",
       "deadline": "2027-01-13",
       "tags": [
         "grant"
@@ -44,7 +44,7 @@
       "link": "https://www.grants.gov/search-results-detail/363225",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017180",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:43.020284+00:00",
+      "published": "2026-12-31T23:57:41.790805+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -61,7 +61,7 @@
       "link": "https://www.grants.gov/search-results-detail/364309",
       "summary": "National Endowment for the Humanities | opportunity 20270505-TD-TR",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:43.019909+00:00",
+      "published": "2026-12-31T23:57:41.790223+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -78,7 +78,7 @@
       "link": "https://www.grants.gov/search-results-detail/364310",
       "summary": "National Endowment for the Humanities | opportunity 20270505-ECD",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:42.151782+00:00",
+      "published": "2026-12-31T23:57:41.072815+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -95,7 +95,7 @@
       "link": "https://www.grants.gov/search-results-detail/364393",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity CPAIG2027",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:41.392345+00:00",
+      "published": "2026-12-31T23:57:40.393808+00:00",
       "deadline": "2027-02-25",
       "tags": [
         "grant"
@@ -112,7 +112,7 @@
       "link": "https://www.grants.gov/search-results-detail/364363",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01GAP1",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:41.391999+00:00",
+      "published": "2026-12-31T23:57:40.393281+00:00",
       "deadline": "2027-02-11",
       "tags": [
         "grant"
@@ -129,7 +129,7 @@
       "link": "https://www.grants.gov/search-results-detail/322314",
       "summary": "U.S. Mission to Cambodia | opportunity PAS-CB-600-20-PAS-0003",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:41.391631+00:00",
+      "published": "2026-12-31T23:57:40.392721+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -146,7 +146,7 @@
       "link": "https://www.grants.gov/search-results-detail/364394",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity USAFCP2027",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:41.391214+00:00",
+      "published": "2026-12-31T23:57:40.392081+00:00",
       "deadline": "2027-06-30",
       "tags": [
         "grant"
@@ -163,7 +163,7 @@
       "link": "https://www.grants.gov/search-results-detail/364205",
       "summary": "National Aeronautics and Space Administration | opportunity NNH27ZHA002C",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:41.390704+00:00",
+      "published": "2026-12-31T23:57:40.391272+00:00",
       "deadline": "2027-02-01",
       "tags": [
         "grant"
@@ -180,7 +180,7 @@
       "link": "https://www.grants.gov/search-results-detail/364409",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003670",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.614621+00:00",
+      "published": "2026-12-31T23:57:39.680913+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -200,7 +200,7 @@
       "link": "https://www.grants.gov/search-results-detail/364408",
       "summary": "Advanced Research Projects Agency Energy  | opportunity DE-FOA-0003669",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.614196+00:00",
+      "published": "2026-12-31T23:57:39.680268+00:00",
       "deadline": "2027-01-19",
       "tags": [
         "grant"
@@ -220,7 +220,7 @@
       "link": "https://www.grants.gov/search-results-detail/362984",
       "summary": "National Endowment for the Arts | opportunity 2027FCAHDOM02",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.612676+00:00",
+      "published": "2026-12-31T23:57:39.677961+00:00",
       "deadline": "2027-06-07",
       "tags": [
         "grant"
@@ -237,7 +237,7 @@
       "link": "https://www.grants.gov/search-results-detail/362983",
       "summary": "National Endowment for the Arts | opportunity 2027FCAH02",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.612297+00:00",
+      "published": "2026-12-31T23:57:39.677356+00:00",
       "deadline": "2027-03-08",
       "tags": [
         "grant"
@@ -254,7 +254,7 @@
       "link": "https://www.grants.gov/search-results-detail/364365",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHLABS",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.611743+00:00",
+      "published": "2026-12-31T23:57:39.676526+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -274,7 +274,7 @@
       "link": "https://www.grants.gov/search-results-detail/361554",
       "summary": "Bureau Of Educational and Cultural Affairs | opportunity DFOP0017204",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.610921+00:00",
+      "published": "2026-12-31T23:57:39.675276+00:00",
       "deadline": null,
       "tags": [
         "grant"
@@ -291,7 +291,7 @@
       "link": "https://www.grants.gov/search-results-detail/364245",
       "summary": "National Endowment for the Arts | opportunity NEAPANS26",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.610426+00:00",
+      "published": "2026-12-31T23:57:39.674564+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -308,7 +308,7 @@
       "link": "https://www.grants.gov/search-results-detail/364303",
       "summary": "National Endowment for the Arts | opportunity NEAPS2605",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.610046+00:00",
+      "published": "2026-12-31T23:57:39.673980+00:00",
       "deadline": "2027-01-14",
       "tags": [
         "grant"
@@ -325,7 +325,7 @@
       "link": "https://www.grants.gov/search-results-detail/364364",
       "summary": "National Endowment for the Arts | opportunity 2027NEA01RESEARCHGRANTS",
       "source": "Grants.gov",
-      "published": "2026-12-31T15:00:40.609708+00:00",
+      "published": "2026-12-31T23:57:39.673436+00:00",
       "deadline": "2027-03-29",
       "tags": [
         "grant"
@@ -447,29 +447,6 @@
       "location_mode": "not_specified"
     },
     {
-      "id": "bbe45ffdec7f27c9005c2595310dac6fff6a1f46",
-      "title": "Reverie: Memory and the Imagination",
-      "link": "https://artdeadline.com/ops/orange-art/",
-      "summary": "International Deadline: January 10, 2027 - Orange Art Foundation invites artists worldwide, at every stage of their careers, to submit work for Reverie. Twenty artists will be selected for the curated online exhibition. All submissions will also be considered for future shows and book projects...",
-      "source": "ArtDeadline",
-      "published": "2026-12-21T17:59:40+00:00",
-      "deadline": "2027-01-10",
-      "tags": [
-        "opportunity"
-      ],
-      "region": "Remote",
-      "kind": "opportunity",
-      "description": "International Deadline: January 10, 2027 - Orange Art Foundation invites artists worldwide, at every stage of their careers, to submit work for Reverie. Twenty artists will be selected for the curated online exhibition. All submissions will also be considered for future shows and book projects...",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "remote",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
-      ]
-    },
-    {
       "id": "9446725aa2c6a25e079dd668ae8bb0f531d6e2d7",
       "title": "NYFA Fiscal Sponsorship is Honored to Support These 26 New York State Council on the Arts (NYSCA) Grantees!",
       "link": "https://www.nyfa.org/news/nyfa-fiscal-sponsorship-is-honored-to-support-these-26-new-york-state-council-on-the-arts-nysca-grantees/",
@@ -510,29 +487,6 @@
       "location_mode": "not_specified",
       "required_roles": [
         "Artist"
-      ]
-    },
-    {
-      "id": "56dc2f6052ca4eccd047fadde0c00c4820781aed",
-      "title": "Paint Annapolis 2027",
-      "link": "https://artdeadline.com/ops/mfa-arts/",
-      "summary": "International Deadline: January 20, 2027 – For 26 years, Paint Annapolis has been a premier outdoor painting event. Open to artists worldwide, apply to be a juried artist to paint our beautiful historic town, exhibit your work in Circle Gallery, and compete for cash awards totaling $15,000...",
-      "source": "ArtDeadline",
-      "published": "2026-11-11T20:19:39+00:00",
-      "deadline": "2027-01-20",
-      "tags": [
-        "opportunity"
-      ],
-      "region": null,
-      "kind": "opportunity",
-      "description": "International Deadline: January 20, 2027 – For 26 years, Paint Annapolis has been a premier outdoor painting event. Open to artists worldwide, apply to be a juried artist to paint our beautiful historic town, exhibit your work in Circle Gallery, and compete for cash awards totaling $15,000...",
-      "opportunity_type": "exhibition_opportunity",
-      "location_mode": "not_specified",
-      "required_roles": [
-        "Artist"
-      ],
-      "project_types": [
-        "Exhibition"
       ]
     },
     {
@@ -712,6 +666,21 @@
       "image": null
     },
     {
+      "id": "b2d70494f6cd6e97cc6bea7865ab04c3c062ae69",
+      "title": "DUMBO Decked Out",
+      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
+      "summary": "by Augenblick Studios and Katie Wendt · Projection · Manhattan Bridge Anchorage at Anchorage Place between Water Street and Front Street and at Adams Street between Water Street and Front Street as well as onto the Brooklyn-Queens Expressway at Project Street and Jay Street, New York · 2026",
+      "source": "NYC Temporary Public Art",
+      "published": "2026-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Northeast",
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "3d7fa50ef69a648202b9031e45119d594f1cc93d",
       "title": "Community Quilt",
       "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
@@ -772,6 +741,21 @@
       "image": null
     },
     {
+      "id": "e96a97e2011945fe93d614fda6e2c98c68fea05c",
+      "title": "Chromatic Rhythm",
+      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
+      "summary": "by Vanesa Alvarez Diaz · Mural · Troy Avenue between Prospect Place and St Marks Place, New York · 2026",
+      "source": "NYC Temporary Public Art",
+      "published": "2026-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Northeast",
+      "kind": "archive",
+      "image": null
+    },
+    {
       "id": "5effd5ef523ecda2804a4e8880ad5e5aa773fc6d",
       "title": "Day to Day",
       "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
@@ -806,6 +790,21 @@
       "title": "Clouds",
       "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
       "summary": "by Olaf Breuning · Sculpture · Broadway Boulevard Plaza between 39th Street and 40th Street, New York · 2026",
+      "source": "NYC Temporary Public Art",
+      "published": "2026-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Northeast",
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "96f4e8da6d11e3961378dd44ddeed37046433a6a",
+      "title": "AQUA COSMOS: The Hudson Canyon",
+      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
+      "summary": "by Anita Glesta · Projection · Brooklyn Bridge abutment at Brooklyn Bridge Park, New York · 2026",
       "source": "NYC Temporary Public Art",
       "published": "2026-01-01T00:00:00+00:00",
       "deadline": null,
@@ -881,6 +880,21 @@
       "title": "The Bower",
       "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
       "summary": "by Elsa Ponce · Sculpture · Foley Square, New York · 2026",
+      "source": "NYC Temporary Public Art",
+      "published": "2026-01-01T00:00:00+00:00",
+      "deadline": null,
+      "tags": [
+        "public art"
+      ],
+      "region": "Northeast",
+      "kind": "archive",
+      "image": null
+    },
+    {
+      "id": "e4e8a29c0ca1eab2be21155a15886c08f9c5111c",
+      "title": "Big Spinning Wheels",
+      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
+      "summary": "by Josh Cohen · Sculpture · 31st and Vernon Blvd, New York · 2026",
       "source": "NYC Temporary Public Art",
       "published": "2026-01-01T00:00:00+00:00",
       "deadline": null,
@@ -1136,66 +1150,6 @@
       "title": "Dreams and Doodles",
       "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
       "summary": "by Ian Sullivan · Footbridge Mural · Footbridge at West 235th Street & Henry Hudson Parkway, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "9091040739c3aefda2656d500f5638efc8f455ef",
-      "title": "Let Spirits Flow – The Yangtze Dragon",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by SMOE Studio + Artolution · Asphalt Mural · Doyers Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3d28e3f45ffe23fa93087ef529b50261da4321c0",
-      "title": "Tompkinsville Lightway",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by A + A + A and Urechi Ogugo · Lighting Intervention · Victory Boulevard and Bay Street, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "3dc318ae54b73c4b4f3ee4ec0a3cb820b79f76e4",
-      "title": "Pink Clouds",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by Haemee Han · Intervention · Hillel Place Plaza on Hillel Place between Flatbush Avenue and Kenilworth Place, New York · 2026",
-      "source": "NYC Temporary Public Art",
-      "published": "2026-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Northeast",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "cb6fd5e5c25cc7efd672fc7cd82abab22652550a",
-      "title": "Hurley Whirly",
-      "link": "https://data.cityofnewyork.us/d/3r2x-bnmj",
-      "summary": "by David Barthold · Sculpture · Fourth Avenue at Second Street, New York · 2026",
       "source": "NYC Temporary Public Art",
       "published": "2026-01-01T00:00:00+00:00",
       "deadline": null,
@@ -1807,21 +1761,6 @@
       "image": null
     },
     {
-      "id": "68a587f68cb0dea9df125627e8d407434a09eaa6",
-      "title": "Prarie Hyacinth",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Laura Marie Sanchez & T.J. Hine · 1324 W Devon, Chicago · 2021",
-      "source": "Chicago Mural Registry",
-      "published": "2021-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "8d54e493228a5bd07e4c88e4899784d08c98a84d",
       "title": "Heydays",
       "link": "https://mta.info/agency/arts-design/collection/heydays",
@@ -2002,36 +1941,6 @@
       "image": null
     },
     {
-      "id": "79b8bc71d49027a41284261b2eb7ea0006b67aaf",
-      "title": "Grow and Flow",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Molly Z · 1319 W Wilson Ave, Chicago · 2020",
-      "source": "Chicago Mural Registry",
-      "published": "2020-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "e31042f67a1c3fe55f51f4adf9779a828a0a8ee8",
-      "title": "Myrtis Jackson",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Corbin DeShazo · 7498 S Ashland Ave, Chicago · 2020",
-      "source": "Chicago Mural Registry",
-      "published": "2020-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
       "id": "5a7a1abaf0d126d6fe947bad0ccf967a570ac08d",
       "title": "An Ode to Eleanor (Youth)",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
@@ -2096,21 +2005,6 @@
       "title": "Letter U",
       "link": "https://data.cityofchicago.org/d/we8h-apcf",
       "summary": "by Marry Tonnu · 1516 W Cortland St, Chicago · 2019",
-      "source": "Chicago Mural Registry",
-      "published": "2019-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "52785043dc6b2afdc41a1ec026eb2189b3ecb322",
-      "title": "Letter B",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Marry Tonnu · 1690 N Elston Ave, Chicago · 2019",
       "source": "Chicago Mural Registry",
       "published": "2019-01-01T00:00:00+00:00",
       "deadline": null,
@@ -3643,21 +3537,6 @@
       "summary": "by Artists Dzine and Olivia Gude · 2950 W Washington Blvd, Chicago · 1993",
       "source": "Chicago Mural Registry",
       "published": "1993-01-01T00:00:00+00:00",
-      "deadline": null,
-      "tags": [
-        "public art"
-      ],
-      "region": "Midwest",
-      "kind": "archive",
-      "image": null
-    },
-    {
-      "id": "011c22af42d6b8ebd65b2d02b27462f44155174e",
-      "title": "Fabric of Our Lives",
-      "link": "https://data.cityofchicago.org/d/we8h-apcf",
-      "summary": "by Miriam Socoloff and Cynthia Weiss · 3003 W Touhy Ave, Chicago · 1980",
-      "source": "Chicago Mural Registry",
-      "published": "1980-01-01T00:00:00+00:00",
       "deadline": null,
       "tags": [
         "public art"
